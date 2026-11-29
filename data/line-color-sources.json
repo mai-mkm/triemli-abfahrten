@@ -1292,6 +1292,30 @@
         "evidence": "Historical regional network; not valid evidence for 2026 without comparison",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "ticino-bus-geodata",
+      "region": "Arcobaleno",
+      "stage": "machine",
+      "url": "https://data.geo.ti.ch/?p=ti_012_1_v1_0",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "INTERLIS bus network ZIP dated 2026-11-24; identity candidate, schema and color fields untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-bav-concession",
+      "region": "Ostwind",
+      "stage": "website",
+      "url": "https://www.output.tu-verzeichnisse.bav.admin.ch/Pages/Licenses/About.aspx?LicenseId=3022",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Operator and route identity reference, no color evidence; page includes future change date 2026-12-13",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -1526,6 +1550,10 @@
       "SZU current railway symbols",
       "ARL current validity and colors",
       "SBB interactive extraction"
-    ]
+    ],
+    "rhb_annual_report": {
+      "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/35puE2e8fZLqqpXIHbp7Hm/0a8db8e80651b2fc0e505830b91765be/Gesch%C3%83_ftsbericht_und_Nachhaltigkeitsbericht_RhB_2025.pdf",
+      "note": "Network map uniform red strokes; not suitable as individual line color evidence"
+    }
   }
 }
