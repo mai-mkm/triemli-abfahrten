@@ -15,6 +15,29 @@
       "id": "ch",
       "url": "https://opentransportdata.swiss/de/cookbook/timetable-cookbook/gtfs/",
       "status": "no_color_fields"
+    },
+    {
+      "id": "sitg-tpg-tram",
+      "url": "https://thematic.sitg.ge.ch/arcgis/rest/services/MOBILITE_GENERAL/FeatureServer/39",
+      "format": "ArcGIS renderer",
+      "status": "map_colors_verified",
+      "license": "reuse terms pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "bvb-night",
+      "url": "https://www.bvb.ch/wp-content/bvb/dokumente/liniennetzplan/2025/Nachtnetz%20BVB_ab_Dez_2024.pdf",
+      "status": "historical_map_exact_hex_pending"
+    },
+    {
+      "id": "tpg-map-2027",
+      "url": "https://www.tpg.ch/sites/default/files/2026-11/Geneve%20TPG%20Plan%20Schematique%2020261213.pdf",
+      "status": "map_exact_hex_pending"
+    },
+    {
+      "id": "sitg-tpg-limited",
+      "url": "https://thematic.sitg.ge.ch/arcgis/rest/services/MOBILITE_GENERAL/FeatureServer/42",
+      "status": "renderer_extraction_pending"
     }
   ],
   "regions": [
@@ -24,7 +47,7 @@
     },
     {
       "name": "TNW",
-      "status": "pending"
+      "status": "historical_map_found"
     },
     {
       "name": "Libero",
@@ -52,7 +75,7 @@
     },
     {
       "name": "unireso",
-      "status": "pending"
+      "status": "partial_map_colors_verified"
     },
     {
       "name": "Frimobil",
@@ -95,5 +118,63 @@
       "status": "pending"
     }
   ],
-  "records": []
+  "records": [
+    {
+      "key": "sitg-tpg-tram:TPG:tram:12",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "12",
+      "background": "#F5A300",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:14",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "14",
+      "background": "#5A1E82",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:15",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "15",
+      "background": "#84471C",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:17",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "17",
+      "background": "#00ACE7",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:18",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "18",
+      "background": "#B82F89",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    }
+  ],
+  "agency_ids": {
+    "SBB": "11",
+    "Thurbo": "65",
+    "BVB": "823",
+    "BLT": "37",
+    "Bernmobil": "827"
+  }
 }
