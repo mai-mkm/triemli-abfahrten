@@ -494,7 +494,18 @@
         "K",
         "F",
         "B"
-      ]
+      ],
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "url": "https://opentransportdata.swiss/de/cookbook/timetable-cookbook/hafas-rohdaten-format-hrdf/",
+        "example": {
+          "line": "68",
+          "foreground": "#FFFFFF",
+          "background": "#EC619F"
+        },
+        "note": "Documentation example only, not current operator assignment or live dataset validation"
+      }
     },
     {
       "id": "amsa-lines",
@@ -555,6 +566,19 @@
       "stage": "network",
       "url": "https://www.postauto.ch/it/orario-e-rete/rete-di-trasporto",
       "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "sbb-official-fpl-icons",
+      "region": "national",
+      "stage": "website",
+      "url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+      "status": "official_icon_catalog_confirmed",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official timetable icons; downloadable assets; product-brand icons must not be recolored.",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -729,5 +753,25 @@
       "TPL": "955"
     },
     "note": "Business codes require crosswalk to GTFS agency IDs; not assumed identical."
+  },
+  "source_verification_policy": {
+    "levels": [
+      "candidate",
+      "documented_capability",
+      "sample_extracted",
+      "line_identity_verified",
+      "validated"
+    ],
+    "required_for_validated": [
+      "source URL",
+      "retrieval date",
+      "timetable validity",
+      "operator and mode and line identity",
+      "original artifact or reproducible extraction evidence",
+      "color role and RGB",
+      "independent validation"
+    ],
+    "legacy_statuses": "Do not interpret previous page-found or verified-page labels as validated color sources.",
+    "sbb_online": "mandatory fallback; interactive extraction still pending"
   }
 }
