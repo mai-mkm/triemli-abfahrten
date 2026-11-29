@@ -1436,6 +1436,54 @@
         "evidence": "R1 Davos–Filisur confirmed; no color evidence",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "ab-timetable-index",
+      "region": "Ostwind",
+      "stage": "timetable",
+      "url": "https://appenzellerbahnen.ch/de/reiseinformationen/fahrplan.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Six railway corridors with station departure tables valid 2025-12-14; two regional map downloads; RGB unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "gr-canton-network",
+      "region": "Graubünden",
+      "stage": "network",
+      "url": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/oev/angebote/liniennetz/Seiten/liniennetz.aspx",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official canton refers to graubünden invia, historical network graphics 2023–2025 only",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-regional-index-all",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/zonen-zonenplaene/regionalnetz.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official regional PDF index indexed by stop; individual PDF validity pending",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-network-index-all",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/zonen-zonenplaene.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Six day network downloads and three night network downloads; individual colors unknown",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -1674,6 +1722,27 @@
     "rhb_annual_report": {
       "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/35puE2e8fZLqqpXIHbp7Hm/0a8db8e80651b2fc0e505830b91765be/Gesch%C3%83_ftsbericht_und_Nachhaltigkeitsbericht_RhB_2025.pdf",
       "note": "Network map uniform red strokes; not suitable as individual line color evidence"
+    },
+    "graubuenden_postauto": {
+      "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz?shortcut=pa-de-liniennetze",
+      "regions": [
+        "Landquart/Chur",
+        "Bündner Herrschaft",
+        "Chur/Flims/Laax/Ilanz",
+        "Prättigau",
+        "Klosters",
+        "Flüela",
+        "Davos",
+        "Surselva",
+        "Chur/Mittelbünden",
+        "Thusis",
+        "Mesolcina/Val Calanca",
+        "Oberengadin/Bergell",
+        "Scuol/Samnaun",
+        "Val Müstair/Zernez",
+        "Valposchiavo"
+      ],
+      "status": "Official index inspected; individual maps and RGB unverified"
     }
   }
 }
