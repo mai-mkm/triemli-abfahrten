@@ -2111,5 +2111,20 @@
       ],
       "sbb_posters_scope": "Official SBB poster page explicitly excludes stations operated by other rail companies; online journey fallback remains mandatory"
     }
+  },
+  "monochrome_review_policy": {
+    "scope": "all_operators",
+    "mandatory_network_crosscheck": [
+      "Bernmobil"
+    ],
+    "trigger": "achromatic timetable badge, including black, white and grey",
+    "retain_original_badge": true,
+    "network_badge_role": "badge_background",
+    "network_stroke_role": "network_line_stroke",
+    "require_same_operator_mode_line_year": true,
+    "automatic_promotion": false,
+    "allow_confirmed_black": true,
+    "unresolved_status": "monochrome_crosscheck_pending",
+    "preserve_validated_records": true
   }
 }
