@@ -764,6 +764,30 @@
         "evidence": "Municipal index of operator network maps",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "vbg-regional-network",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.vbg.ch/liniennetz-und-haltestellen/liniennetz-fahrplaene-und-haltestellen/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Three regional PDF maps plus interchange maps",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "vbsg-stop-timetables",
+      "region": "Ostwind",
+      "stage": "timetable",
+      "url": "https://www.vbsg.ch/home/fahrplaene-netzplan/fahrplan-nach-haltestellen.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 stop timetables and timetable booklet",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -962,5 +986,28 @@
   "coverage_reference": {
     "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
     "note": "SLNID inventory; new model planned spring 2027; legacy data transition until approximately mid-2027"
+  },
+  "source_discovery_notes": {
+    "postauto": {
+      "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz",
+      "verified": "2026-11-29",
+      "regions": [
+        "Bern",
+        "Berner Oberland",
+        "Neuenburg",
+        "Jura",
+        "Nordschweiz",
+        "Ostschweiz",
+        "Wallis",
+        "Zentralschweiz",
+        "Zürich"
+      ],
+      "note": "Regional PDF listings verified; individual downloads and colors pending"
+    },
+    "sbb": {
+      "url": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/streckennetz-netzplaene.html",
+      "verified": "2026-11-29",
+      "note": "National network and long-distance line map PDFs confirmed; interactive journey symbols remain untested"
+    }
   }
 }
