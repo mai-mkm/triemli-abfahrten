@@ -1,7 +1,7 @@
 import io
 import unittest
 import zipfile
-from hrdf_color_probe import parse_linie, inspect_hrdf
+from hrdf_color_probe import parse_linie, inspect_hrdf, parse_betrieb, fplan_candidates
 from netex_color_probe import inspect_archive
 
 class ColorProbeTests(unittest.TestCase):
@@ -26,5 +26,14 @@ class ColorProbeTests(unittest.TestCase):
             self.assertEqual(rows[0]["rgb"],"#EC619F")
             self.assertEqual(rows[0]["ancestor_ids"],["line1"])
             self.assertEqual(rows[0]["status"],"candidate_identity_and_role_pending")
+    def test_operator_mapping(self):
+        rows=parse_betrieb(['00001 K "A" L "Operator A" V "Operator A" N "ch:1:sboid:1"', '00001 : 000801'])
+        self.assertEqual(rows["000801"][0]["sboid"],"ch:1:sboid:1")
+    def test_explicit_line_reference(self):
+        rows=fplan_candidates(["*Z 12345 000801","*G BUS","*L #0000068"],{"0000068"})
+        self.assertEqual(rows["0000068"][0]["tu_code"],"000801")
+        self.assertEqual(rows["0000068"][0]["mode_candidates"],["BUS"])
+    def test_unrelated_line_not_assigned(self):
+        self.assertEqual(fplan_candidates(["*Z 12345 000801","*L #0000069"],{"0000068"}),{})
 if __name__=="__main__":
     unittest.main()
