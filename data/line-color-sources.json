@@ -932,6 +932,66 @@
         "evidence": "Municipal confirmation of 441 and 461; no RGB evidence",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "bogg-502-2026",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/446/4.0%20502_520TRZE1_1_Hin.pdf",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 502, valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-505-2026",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/450/29.0%20505_520OLHA1_1_Hin.pdf",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 505, valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-505-2026-second-stop",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/44F/25.0%20505_520OLCH1_1_Hin.pdf",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 505 second stop; same publisher, not independent evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-situations",
+      "stage": "network",
+      "url": "https://bogg.ch/fahrplaene-und-netz/situationsplaene/",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Operator announces line and timetable PDFs for timetable change, webpage states 2026-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-online",
+      "stage": "timetable",
+      "url": "https://bogg.ch/fahrplaene-und-netz/online-fahrplan/",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Journey input form; rendered result not tested",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
