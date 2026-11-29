@@ -21,3 +21,7 @@ Ergebnisse:
 7. Vollständigkeit erst melden, wenn jede aktive Linie einem belegten Status zugeordnet ist. Keine automatische Veröffentlichung ohne Freigabe.
 
 Status: Erstabgleich unvollständig; keine neuen Farbwerte in diesem Durchlauf. Quellenkatalog: line-color-sources.json.
+
+## Weitere Recherche
+Suchanfragen: `Schweiz GTFS route_color TPG Lausanne TL Basel BVB Bernmobil Linienfarben open data download`; `site:data.stadt-zuerich.ch vbz fahrplandaten gtfs zip 2026 routes`.
+Nationaler Sollbestand, historischer Snapshot 2026-09-09, 235.9 MB: https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/fe5f2e22-156a-4375-9373-031ecdd7e72c/download/gtfs_fp2026_20260909.zip . Noch nicht heruntergeladen oder extrahiert; aktuellerer Snapshot erforderlich. ZVV-Katalog listet 2027-Archive. Keine neuen verifizierten Farbwerte.
