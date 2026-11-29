@@ -1834,6 +1834,30 @@
         "evidence": "Official passenger dataset listed; permalink download and LINIE contents not yet tested",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "bernmobil-network-bern-2026",
+      "url": "https://www.bernmobil.ch/sites/default/files/2025-11/Libero%20Netzplan%20Bern%202026.pdf",
+      "stage": "network",
+      "format": "PDF",
+      "operator": "Bernmobil",
+      "year": 2026,
+      "valid_from": "2025-12-14",
+      "status": "candidate",
+      "checked": "2026-11-29",
+      "notes": "Shared Libero network: identify operator and color role independently; mandatory monochrome cross-check."
+    },
+    {
+      "id": "bernmobil-network-regional-2026",
+      "url": "https://www.bernmobil.ch/sites/default/files/2025-11/Libero%20Netzplan%20Belp-M%C3%BCnsingen-Konolfingen%202026.pdf",
+      "stage": "network",
+      "format": "PDF",
+      "operator": "Bernmobil",
+      "year": 2026,
+      "valid_from": "2025-12-14",
+      "status": "candidate",
+      "checked": "2026-11-29",
+      "notes": "Shared Libero network: identify operator and color role independently; mandatory monochrome cross-check."
     }
   ],
   "regions": [
