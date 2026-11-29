@@ -39,3 +39,12 @@ Suchanfragen: `site:bvb.ch Liniennetzplan Basel Linienfarben tram PDF`; `site:be
 - postauto-network: https://www.postauto.ch/de/fahrplan-und-netz/liniennetz (official regional PDF index); keine exakten HEX-Werte extrahiert.
 - basel-history: https://www.wp.tram-bus-basel.ch/2020/04/18/linienfuehrung-und-nummerierung/ (secondary descriptive colors); keine exakten HEX-Werte extrahiert.
 Lausanne: Suchresultat von 2022 nicht als aktueller Farbnachweis geeignet. Basel: sekundäre Quelle nennt Farbgruppen und Schriftfarben, keine exakten HEX-Werte. Keine neuen verifizierten Farbwerte.
+
+## Betreiberrecherche: Lugano, Neuchâtel, Lausanne
+Tatsächliche Suchanfragen: `site:t-l.ch plan réseau lignes Lausanne pdf`, `site:tplsa.ch mappa rete linee Lugano pdf`, `site:transn.ch plan réseau lignes pdf`.
+- tpl-lines: https://www.tplsa.ch/3/0/newlinee-e-orari-cerca.html (official line index)
+- tpl-line8: https://www.tplsa.ch/15/28/new2r-linee-orari-linea-8.html (official individual line)
+- transn-plans: https://www.transn.ch/plans/ (official plan index)
+- transn-2026: https://www.transn.ch/fileadmin/transn/pdf/Plans/plan_reseau_2026_transN.pdf (official PDF valid 2025-12-14 to 2026-12-12)
+- tl-historical: https://www.t-l.ch/app/uploads/2024/12/N%C2%B05_En-ligne-directe-avec-les-communes_avril-2024.pdf (historical PDF)
+Wiederverwendbare Regel: Bei fehlender Linienfarbe zuerst Betreiber-Website und einzelne Linienseiten prüfen, dann aktuelle Netzpläne und deren Vektorfarben, anschließend offizielle Geodaten. Alte Pläne nur als historische Hinweise speichern; Kartenfarben nicht automatisch als Markenfarben behandeln. Quellenverzeichnis vor jeder Suche lesen und offene Betreiber priorisieren. Keine neuen exakten Farben extrahiert.
