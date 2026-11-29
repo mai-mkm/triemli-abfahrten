@@ -172,6 +172,70 @@
       "url": "https://www.zvb.ch/fahrplan/fahrplan-zvb-2026/",
       "status": "official_source_exact_colors_pending",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "zvv-lines",
+      "region": "ZVV",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "bvb-timetable",
+      "region": "TNW",
+      "url": "https://www.bvb.ch/de/fahrplan/haltestellen-fahrplan/",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "tnw-timetable",
+      "region": "TNW",
+      "url": "https://www.tnw.ch/fahrplan-liniennetz/haltestellenfahrplaene/abruf-von-fahrplaenen",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "ava-timetable",
+      "region": "A-Welle",
+      "url": "https://www.aargauverkehr.ch/reisen/fahrplaene/fahrplan",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "bls-timetable",
+      "region": "Libero",
+      "url": "https://www.bls.ch/de/fahren/fahrplan/bls-linien",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "bba-timetable",
+      "region": "A-Welle",
+      "url": "https://www.busaarau.ch/fahrplan-und-netz/fahrplaene",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "tpg-lines",
+      "region": "unireso",
+      "url": "https://www.tpg.ch/fr/lignes",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "postauto-timetable",
+      "region": "national",
+      "url": "https://www3.postauto.ch/de/fahrplan-und-netz/haltestellenfahrplan",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
     }
   ],
   "regions": [
