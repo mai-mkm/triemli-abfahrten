@@ -38,6 +38,14 @@ def inspect_hrdf(archive):
             matches=fplan_candidates((raw.decode('utf-8',errors='replace') for raw in stream),wanted)
         for row in result:
             row['fplan_candidates']=matches.get(row['hrdf_line_id'],[])
+    operator_files=[n for n in archive.namelist() if n.rsplit('/',1)[-1].upper()=='BETRIEB_DE']
+    if len(operator_files)==1:
+        with archive.open(operator_files[0]) as stream:
+            operators=parse_betrieb(raw.decode('utf-8',errors='replace') for raw in stream)
+        for row in result:
+            for candidate in row.get('fplan_candidates',[]):
+                candidate['operator_candidates']=operators.get(candidate['tu_code'],[])
+                candidate['regional_identity_pending']=candidate['tu_code'].lstrip('0')=='801'
     return result
 
 def fplan_candidates(lines, wanted):
@@ -66,3 +74,17 @@ def fplan_candidates(lines, wanted):
                 refs.append((ref[1:],line[11:].strip()))
     flush()
     return {k:[{"tu_code":op,"mode_candidates":list(m),"section":b} for op,m,b in sorted(v)] for k,v in result.items()}
+
+def parse_betrieb(lines):
+    names={}
+    codes=defaultdict(set)
+    for raw in lines:
+        line=raw.split("%",1)[0].strip()
+        header=re.match(r'^(\d{5})\s+K\s+"([^"]*)"\s+L\s+"([^"]*)"\s+V\s+"([^"]*)"(?:\s+N\s+"([^"]*)")?',line)
+        if header:
+            key,short,long,full,sboid=header.groups()
+            names[key]=(short.strip(),long,full,sboid)
+        else:
+            link=re.fullmatch(r'(\d{5})\s*:\s*(\S+)',line)
+            if link: codes[link[2]].add(link[1])
+    return {code:[dict(short_name=names[k][0],long_name=names[k][1],full_name=names[k][2],sboid=names[k][3]) for k in sorted(keys) if k in names] for code,keys in codes.items()}
