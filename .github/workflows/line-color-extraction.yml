@@ -35,7 +35,7 @@ jobs:
           name: national-inventory
           path: extraction/
   extract:
-    needs: plan
+    needs: [plan, inventory]
     runs-on: ubuntu-latest
     timeout-minutes: 15
     strategy:
@@ -48,6 +48,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
       - run: pip install pymupdf pillow numpy scikit-image
       - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
       - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
