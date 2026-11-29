@@ -495,6 +495,38 @@
         "F",
         "B"
       ]
+    },
+    {
+      "id": "amsa-lines",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://www.amsa.ch/orari/",
+      "operator_code": "736",
+      "status": "page_found_color_pending",
+      "note": "Page states validity from 2024-12-15; verify current timetable year"
+    },
+    {
+      "id": "fart-line1",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://fartiamo.ch/linea-1/?lang=de",
+      "operator_code": "817",
+      "status": "page_found_color_pending"
+    },
+    {
+      "id": "lugano-bus-directory",
+      "region": "Arcobaleno",
+      "stage": "website",
+      "url": "https://www.lugano.ch/vivere-lugano/muoversi-lugano/trasporti-pubblici/bus.html",
+      "status": "municipal_line_identity_reference_color_pending"
+    },
+    {
+      "id": "postauto-it-network",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.postauto.ch/it/orario-e-rete",
+      "operator_code": "801",
+      "status": "page_found_color_pending"
     }
   ],
   "regions": [
@@ -643,5 +675,25 @@
     "deep_link_documentation": "https://company.sbb.ch/content/dam/internet/corporate/downloads/de/sbb-als-geschaeftspartner/dienstleistungen/fahrplanintegration/Deep_Linking_SBB_Fahrplan.pdf.sbbdownload.pdf",
     "identity_reference": "https://opentransportdata.swiss/de/cookbook/open-journey-planner-ojp-landing-page/ojpstopeventrequest/",
     "strategy": "Select representative adjacent stops per missing inventory line; query operating day; verify operator, mode, line and direction; inspect computed CSS and SVG; compare generic category styling and independent operator evidence; respect rate limits and access terms."
+  },
+  "arcobaleno_operator_reference": {
+    "url": "https://www.ticino.ch/dam/jcr%3Ac7506763-6e01-4a7f-8b43-042a79ccbdbb/Condizioni%20utilizzo%20TiTi_2026-IT%20.pdf",
+    "scope": "Ticino Ticket participants, not necessarily exhaustive Arcobaleno operators",
+    "codes": {
+      "ABL": "862",
+      "AMSA": "736",
+      "ARL": "858",
+      "BPB": "609",
+      "PAG": "801",
+      "FART": "049",
+      "FART_BUS": "817",
+      "SBB_TILO": "011",
+      "FLP": "047",
+      "SNL_BUS": "737",
+      "SNL_SHIP": "190",
+      "SOB": "082",
+      "TPL": "955"
+    },
+    "note": "Business codes require crosswalk to GTFS agency IDs; not assumed identical."
   }
 }
