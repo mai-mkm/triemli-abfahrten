@@ -236,6 +236,150 @@
       "stage": "timetable",
       "status": "pictogram_extraction_pending",
       "format": "official timetable index"
+    },
+    {
+      "id": "engadin-timetable",
+      "region": "Engadin mobil",
+      "stage": "timetable",
+      "url": "https://engadinbus.ch/online-fahrplan",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "engadin-plan",
+      "region": "Engadin mobil",
+      "stage": "network",
+      "url": "https://engadinbus.ch/linienplan",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "a-welle-network",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://www.a-welle.ch/linien-und-zonen/liniennetzplaene/seite",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "a-welle-night",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://www.a-welle.ch/linien-und-zonen/nachtnetzplaene",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ostwind-network",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.ostwind.ch/about/services/zonenplaene/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "fribourg-agglo",
+      "region": "Frimobil",
+      "stage": "timetable",
+      "url": "https://www.agglo-fr.ch/mobilite/bus-agglomeration-fribourgeoise",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-network",
+      "region": "Frimobil",
+      "stage": "network",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/plans-du-reseau/reseaux-tpf/gclid/eaiaiqobchmi8zs7meccgamvud4gab0chqvjeaayasabegjmsfd_bwe",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "sbb-network",
+      "region": "national",
+      "stage": "network",
+      "url": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/streckennetz-netzplaene.html",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-timetable",
+      "region": "FlexTax",
+      "stage": "timetable",
+      "url": "https://www.vbsh.ch/fahrplan/fahrplan-broschueren",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-stops",
+      "region": "FlexTax",
+      "stage": "timetable",
+      "url": "https://www.vbsh.ch/fahrplan/haltestellen-fahrplaene",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-network",
+      "region": "FlexTax",
+      "stage": "network",
+      "url": "https://www.vbsh.ch/downloads",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-line1-2026",
+      "region": "FlexTax",
+      "stage": "timetable",
+      "url": "https://api.vbsh.ch/fileadmin/data/assets/pdf/dateien-2026/taschenfahrplan-linie-1-2026.pdf",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "passepartout-night",
+      "region": "Passepartout",
+      "stage": "timetable",
+      "url": "https://passepartout.ch/nachtnetz/fahrplan/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "passepartout-network",
+      "region": "Passepartout",
+      "stage": "network",
+      "url": "https://passepartout.ch/liniennetz-tarifzonen/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "churbus-downloads",
+      "region": "TransReno",
+      "stage": "timetable",
+      "url": "https://churbus.ch/downloads",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "aags-timetable",
+      "region": "Schwyz",
+      "stage": "timetable",
+      "url": "https://www.aags.ch/fahrplan",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "aags-network",
+      "region": "Schwyz",
+      "stage": "network",
+      "url": "https://www.aags.ch/fahrplan-2",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "z-pass-zones",
+      "region": "Z-Pass",
+      "stage": "network",
+      "url": "https://www.zvv.ch/de/abos-und-tickets/weitere-angebote/tarifverbund-z-pass/zonen-und-zonenplaene.html",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
     }
   ],
   "regions": [
