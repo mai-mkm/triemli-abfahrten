@@ -57,3 +57,12 @@ Suchanfragen: `site:stadtbus.ch Winterthur Liniennetzplan 2026 Linienfarben`; `s
 - zvb-2027: https://www.zvb.ch/fileadmin/Files/ZVB/Bilder_nach_Seitenstruktur/Fahrplan_und_Tickets/ZVB_Liniennetzplan_2027.pdf
 - zvb-lines: https://www.zvb.ch/fahrplan/fahrplan-zvb-2026/
 ZVB 2026 gültig bis 12.12.2026, 2027 ab 13.12.2026. VBSG: Netzplan und Linienverzeichnis. Winterthur: kein verwertbarer Treffer in dieser Suche. Exakte Farbwerte nicht extrahiert; keine neuen Farbsätze.
+
+## Verifizierte Webrecherche und Downloadversuch
+Suchanfragen: `site:data.stadt-zuerich.ch vbz fahrplandaten gtfs routes route_color download 2026`; `Schweiz Liniennetzplan Linienfarben Stadtbus Winterthur Aarau Chur Fribourg Sion 2026 PDF`.
+- https://churbus.ch/linienplan und https://churbus.ch/downloads : aktueller TransReno-Zonenplan 2025/26 gelistet.
+- https://churbus.ch/wp-content/uploads/2020/12/t65143-transreno-gultig-ab-01062023.pdf : historischer Plan; Downloadversuch scheiterte an DNS im Arbeitscontainer; keine RGB-Extraktion.
+- https://www.gr.ch/DE/institutionen/verwaltung/dvs/are/themen/2_Massnahmendokumentation.pdf : Planungsdokument 2025, nicht als aktueller Betriebsfarbnachweis verwenden.
+- https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/streckennetz-netzplaene.html : offizielles Kartenverzeichnis.
+- https://www.postauto.ch/de/fahrplan-und-netz/liniennetz : regionale Netzpläne auch für A-Welle, Wallis und Zentralschweiz.
+- ZVV GTFS 2026/2027 und route_color/route_text_color erneut bestätigt. Keine neuen exakten Farben.
