@@ -728,6 +728,42 @@
         "evidence": "PDF validity from 2025-12-14; legend shared blue regional stroke, not individual badge colors",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "rbs-network",
+      "url": "https://www.rbs.ch/unterwegs/fahrplan-und-haltestellen/liniennetz",
+      "stage": "network",
+      "region": "Libero",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official listing of 4 rail, 18 bus and 3 night lines; downloadable network PDFs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "rbs-timetable",
+      "url": "https://www.rbs.ch/unterwegs/fahrplan-und-haltestellen/fahrplan",
+      "stage": "timetable",
+      "region": "Libero",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Interactive timetable form confirmed; rendered symbols not tested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bern-municipal-index",
+      "url": "https://www.bern.ch/themen/mobilitat-und-verkehr/bus-tram-bahn/oevfahrplan",
+      "stage": "website",
+      "region": "Libero",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Municipal index of operator network maps",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -922,5 +958,9 @@
     ],
     "legacy_statuses": "Do not interpret previous page-found or verified-page labels as validated color sources.",
     "sbb_online": "mandatory fallback; interactive extraction still pending"
+  },
+  "coverage_reference": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "note": "SLNID inventory; new model planned spring 2027; legacy data transition until approximately mid-2027"
   }
 }
