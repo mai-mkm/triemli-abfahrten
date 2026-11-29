@@ -1,5 +1,6 @@
 import json, urllib.request, hashlib, pathlib, re, csv, io, zipfile
 import fitz
+from color_validation import pdf_checks, roundtrip
 import argparse
 from urllib.parse import urljoin
 parser=argparse.ArgumentParser()
@@ -26,11 +27,12 @@ for s in sources:
     try:
         req=urllib.request.Request(s['url'],headers={'User-Agent':'Mozilla/5.0 (line color research)'})
         with urllib.request.urlopen(req,timeout=25) as r:
-            data=r.read(300_000_001); entry['final_url']=r.url
+            data=r.read(300_000_001); entry['final_url']=r.url.split('?')[0]
         if len(data)>300_000_000: raise ValueError('size limit')
         entry['sha256']=hashlib.sha256(data).hexdigest()
         if data.startswith(b'%PDF'):
             candidates=[]
+            validation=[]
             with fitz.open(stream=data,filetype='pdf') as doc:
                 for page in doc:
                     for block in page.get_text('dict')['blocks']:
@@ -43,6 +45,12 @@ for s in sources:
                             c=p.get(color)
                             if c and len(c)==3:
                                 candidates.append({'page':page.number+1,'kind':color,'bbox':list(p['rect']),'rgb':''.join(f'{round(x*255):02X}' for x in c)})
+                    labels=[c for c in candidates if c.get('page')==page.number+1 and 'label' in c]
+                    fills=[c for c in candidates if c.get('page')==page.number+1 and c.get('kind')=='fill']
+                    validation.extend(pdf_checks(page,labels,fills,out/(s['id']+'-comparisons')))
+            (out/(s['id']+'-validation.json')).write_text(json.dumps(validation,indent=2))
+            entry['color_checks']=len(validation)
+            entry['color_matches']=sum(v['status']=='color_match_line_identity_pending' for v in validation)
             (out/(s['id']+'.json')).write_text(json.dumps(candidates))
             entry['status']='pdf_candidates_require_line_assignment'
             entry['candidates']=len(candidates)
@@ -50,6 +58,11 @@ for s in sources:
             with zipfile.ZipFile(io.BytesIO(data)) as z:
                 rows=list(csv.DictReader(io.TextIOWrapper(z.open('routes.txt'),encoding='utf-8-sig')))
             colors=[r for r in rows if re.fullmatch(r'[0-9A-Fa-f]{6}',r.get('route_color') or '')]
+            for row in colors:
+                row['background_validation']=roundtrip(row.get('route_color'))
+                row['foreground_validation']=roundtrip(row.get('route_text_color'))
+            entry['background_roundtrip_pass']=sum(r['background_validation']['status']=='hex_roundtrip_pass' for r in colors)
+            entry['foreground_roundtrip_pass']=sum(r['foreground_validation']['status']=='hex_roundtrip_pass' for r in colors)
             (out/(s['id']+'.json')).write_text(json.dumps(colors))
             entry.update(status='gtfs_extracted',routes=len(rows),colors=len(colors))
         else:
