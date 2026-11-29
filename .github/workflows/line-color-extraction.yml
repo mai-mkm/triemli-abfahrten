@@ -31,6 +31,14 @@ jobs:
                   selected=sorted(set(ids)|{s["id"] for s in sources if s.get("stage")==stage})
                   print(stage+"="+json.dumps(selected),file=f)
           PY
+  parser-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s scripts -p 'test_machine_color_probes.py'
   inventory:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -60,7 +68,7 @@ jobs:
           name: national-coverage-audit
           path: audit/
   machine:
-    needs: [plan, inventory]
+    needs: [plan, inventory, parser-tests]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
