@@ -1,16 +1,24 @@
 import json, urllib.request, hashlib, pathlib, re, csv, io, zipfile
 import fitz
+import argparse
+from urllib.parse import urljoin
+parser=argparse.ArgumentParser()
+parser.add_argument('--source', required=True)
+args=parser.parse_args()
 out=pathlib.Path('extraction'); out.mkdir(exist_ok=True)
-sources=json.loads(pathlib.Path('data/line-color-sources.json').read_text())['sources']
+sources=[s for s in json.loads(pathlib.Path('data/line-color-sources.json').read_text())['sources'] if s['id']==args.source]
 report=[]
 # Discover official ZVV archive URLs from CKAN metadata, rather than only logging HTML links.
 try:
+    if args.source!='zvv': raise StopIteration
     with urllib.request.urlopen("https://data.stadt-zuerich.ch/api/3/action/package_show?id=vbz_fahrplandaten_gtfs",timeout=30) as response:
         metadata=json.load(response)["result"]
     for year in (2026,2027):
         matches=[r for r in metadata["resources"] if r.get("name","")==f"{year}_google_transit.zip"]
         for resource in matches[:1]:
             sources.append({"id":f"zvv-gtfs-{year}","url":resource["url"]})
+except StopIteration:
+    pass
 except Exception as exc:
     report.append({"id":"zvv-discovery","status":"error","error":str(exc)})
 for s in sources:
@@ -50,4 +58,4 @@ for s in sources:
     except Exception as e:
         entry.update(status='error',error=str(e))
     report.append(entry)
-    (out/'report.json').write_text(json.dumps(report,indent=2))
+    (out/(args.source+'-report.json')).write_text(json.dumps(report,indent=2))
