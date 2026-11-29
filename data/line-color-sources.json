@@ -527,6 +527,34 @@
       "url": "https://www.postauto.ch/it/orario-e-rete",
       "operator_code": "801",
       "status": "page_found_color_pending"
+    },
+    {
+      "id": "sbb-abfahrtsplakate-de",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/abfahrtsplakate.html",
+      "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "sbb-abfahrtsplakate-api",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://sbb.opendatasoft.com/explore/dataset/abfahrtsplakate0/",
+      "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "flp-s60",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://flpsa.ch/index/orari-e-biglietti/",
+      "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "postauto-regional-maps-it",
+      "region": "national",
+      "stage": "network",
+      "url": "https://www.postauto.ch/it/orario-e-rete/rete-di-trasporto",
+      "status": "source_page_verified_color_extraction_pending"
     }
   ],
   "regions": [
@@ -674,7 +702,13 @@
   "sbb_timetable_discovery": {
     "deep_link_documentation": "https://company.sbb.ch/content/dam/internet/corporate/downloads/de/sbb-als-geschaeftspartner/dienstleistungen/fahrplanintegration/Deep_Linking_SBB_Fahrplan.pdf.sbbdownload.pdf",
     "identity_reference": "https://opentransportdata.swiss/de/cookbook/open-journey-planner-ojp-landing-page/ojpstopeventrequest/",
-    "strategy": "Select representative adjacent stops per missing inventory line; query operating day; verify operator, mode, line and direction; inspect computed CSS and SVG; compare generic category styling and independent operator evidence; respect rate limits and access terms."
+    "strategy": "Select representative adjacent stops per missing inventory line; query operating day; verify operator, mode, line and direction; inspect computed CSS and SVG; compare generic category styling and independent operator evidence; respect rate limits and access terms.",
+    "priority": "mandatory fallback for unresolved lines after operator timetable lookup",
+    "poster_dataset": "abfahrtsplakate0",
+    "poster_scope": "SBB-operated stations only; other operators require separate sources",
+    "documentation": "https://www.sbb.ch/de/hilfe-und-kontakt/produkte-services/fahrplan.html",
+    "inclusive_reference": "https://www.sbb.ch/de/reiseinformationen/apps/sbb-inclusive.html",
+    "search_status": "interactive journey search not yet executed"
   },
   "arcobaleno_operator_reference": {
     "url": "https://www.ticino.ch/dam/jcr%3Ac7506763-6e01-4a7f-8b43-042a79ccbdbb/Condizioni%20utilizzo%20TiTi_2026-IT%20.pdf",
