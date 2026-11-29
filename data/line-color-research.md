@@ -25,3 +25,7 @@ Status: Erstabgleich unvollständig; keine neuen Farbwerte in diesem Durchlauf. 
 ## Weitere Recherche
 Suchanfragen: `Schweiz GTFS route_color TPG Lausanne TL Basel BVB Bernmobil Linienfarben open data download`; `site:data.stadt-zuerich.ch vbz fahrplandaten gtfs zip 2026 routes`.
 Nationaler Sollbestand, historischer Snapshot 2026-09-09, 235.9 MB: https://data.opentransportdata.swiss/dataset/3d2c18f9-9ef1-463f-a249-5c67604efd74/resource/fe5f2e22-156a-4375-9373-031ecdd7e72c/download/gtfs_fp2026_20260909.zip . Noch nicht heruntergeladen oder extrahiert; aktuellerer Snapshot erforderlich. ZVV-Katalog listet 2027-Archive. Keine neuen verifizierten Farbwerte.
+
+## Weitere Suche 2026-11-29
+Suchanfragen: `GTFS Switzerland regional route_color TPG TL Lugano Basel Bernmobil open data couleurs lignes GTFS`; `site:data.stadt-zuerich.ch vbz fahrplandaten gtfs download zip`.
+TPG dokumentiert GetLinesColors (JSON/XML, lineCode und hexa, aktueller Betriebstag): https://www.tpg.ch/sites/default/files/2019-11/Opendata_tpg_documentation_utilisateurs_v12.pdf . Live-Zugriff nicht geprüft; Beispielwerte nicht übernehmen. geOps bietet nach Verkehrsmittel getrennte nationale Feeds: https://gtfs.geops.ch/ . Transitland nennt nationale Permalinks 2026 und 2027: https://www.transit.land/data/feeds/f-u0-switzerland . Keine neuen extrahierten Farben.
