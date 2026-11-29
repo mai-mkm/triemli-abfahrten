@@ -848,6 +848,90 @@
         "evidence": "Operator explicitly recommends SBB and own live timetable; not itself a color source",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "bsu-libero-2026",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.mylibero.ch/sites/default/files/2025-12/Liniennetz-Solothurn-2026_0.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 map, legend uses line styles and colors for service semantics; badge colors separate",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsu-aremo-2026",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.aremo-mobil.ch/sites/default/files/2026/AREMO-Liniennetz-2026-Solothurn.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Colored number boxes visible in PDF description",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "aremo-network-index",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.aremo-mobil.ch/unterwegs/fahrplan-und-haltestellen/liniennetz",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2027 Solothurn and Grenchen maps; separate validity",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-501-2026",
+      "region": "A-Welle",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/438/20.0%20501_520OLHA1_1_Hin.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 501 stop timetable valid 2025-12-14; RGB not verified",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "travys-yverdon-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://admin-website-478fe4.travys.ch/app/uploads/2025/11/Travys-Plan-Geographique-Yverdon-2026.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Seven differentiated route strokes 601 602 603 604 605 611 613; exact RGB and badge role untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-line-reference",
+      "region": "ZVV",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/ueber-die-szu/sihltalbahn-und-uetlibergbahn",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official S4 S10 identities, no RGB evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "arl-lugano-reference",
+      "region": "Arcobaleno",
+      "stage": "website",
+      "url": "https://www.lugano.ch/la-mia-citta/identita-e-storia/quartieri/molino-nuovo/trasporti/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Municipal confirmation of 441 and 461; no RGB evidence",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -1075,12 +1159,13 @@
       "evidence": "https://autolinee.ch/faq/"
     },
     "remaining_operator_gaps": [
-      "BSU",
-      "BOGG",
-      "TRAVYS",
+      "BSU/AREMO exact badge RGB",
+      "BOGG complete inventory and badge colors",
+      "TRAVYS regional and rail coverage",
       "ABL direct color source",
       "SZU current railway symbols",
-      "ARL current validity"
+      "ARL current validity and colors",
+      "SBB interactive extraction"
     ]
   }
 }
