@@ -38,6 +38,33 @@
       "id": "sitg-tpg-limited",
       "url": "https://thematic.sitg.ge.ch/arcgis/rest/services/MOBILITE_GENERAL/FeatureServer/42",
       "status": "renderer_extraction_pending"
+    },
+    {
+      "id": "tpg-api-doc",
+      "url": "https://www.tpg.ch/sites/default/files/2019-11/Opendata_tpg_documentation_utilisateurs_v12.pdf",
+      "status": "documented_GetLinesColors_live_access_unverified",
+      "format": "JSON/XML",
+      "fields": [
+        "lineCode",
+        "hexa"
+      ],
+      "note": "Example values are not real verified colors."
+    },
+    {
+      "id": "geops-inventory",
+      "url": "https://gtfs.geops.ch/",
+      "status": "inventory_candidate",
+      "format": "GTFS"
+    },
+    {
+      "id": "ch-current-permalink",
+      "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020/permalink",
+      "status": "listed_download_not_tested"
+    },
+    {
+      "id": "ch-future-permalink",
+      "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020/permalink",
+      "status": "listed_download_not_tested"
     }
   ],
   "regions": [
