@@ -34,15 +34,15 @@ jobs:
         with:
           name: national-inventory
           path: extraction/
-  extract:
-    needs: [plan, inventory]
+  machine:
+    needs: [inventory]
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 10
       matrix:
-        source: ${{ fromJSON(needs.plan.outputs.sources) }}
+        source: ["zvv","ch","geops-inventory","ch-current-permalink","ch-future-permalink","tpg-api-doc","sitg-tpg-tram","sitg-tpg-limited"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -62,8 +62,104 @@ jobs:
         with:
           name: evidence-${{ matrix.source }}
           path: extraction/
+  timetable:
+    needs: [inventory, machine]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ["bernmobil-lines","tpl-lines","tpl-line8","vbsg-lines","zvb-lines"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: prior-evidence
+      - run: pip install pymupdf pillow numpy scikit-image
+      - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.source }}
+          path: extraction/
+  network:
+    needs: [inventory, timetable]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ["bvb-night","tpg-map-2027","bvb-2026","blt-network","vbl-2026","postauto-network","transn-plans","transn-2026","vbsg-network","zvb-2026","zvb-2027"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: prior-evidence
+      - run: pip install pymupdf pillow numpy scikit-image
+      - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.source }}
+          path: extraction/
+  website:
+    needs: [inventory, network]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ["basel-history","tl-historical"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: prior-evidence
+      - run: pip install pymupdf pillow numpy scikit-image
+      - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.source }}
+          path: extraction/
   summarize:
-    needs: [inventory, extract]
+    needs: [inventory, machine, timetable, network, website]
     if: always()
     runs-on: ubuntu-latest
     steps:
