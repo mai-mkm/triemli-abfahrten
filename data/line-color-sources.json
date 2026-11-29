@@ -1064,6 +1064,102 @@
         "evidence": "Official 2026-11-23 notice new bus 120 effective 2026-12-13; identity only",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "sob-rgb-2026",
+      "region": "SOB",
+      "stage": "network",
+      "url": "https://www.sob.ch/fileadmin/images/pdf/dienstleistungen/infrastruktur/2026_Liniennetzplan_A-Format-quer-RGB_25642614__003__gross.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "13 line identities and colored badges; valid 2025-12-14; RGB edition preferred",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "sob-cmyk-2026",
+      "region": "SOB",
+      "stage": "network",
+      "url": "https://www.sob.ch/fileadmin/images/pdf/unterwegs/2026_Liniennetzplan_A-Format-hoch-CMYK_25642634.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Same network valid 2025-12-14; CMYK comparison not independent",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "sob-lines",
+      "region": "SOB",
+      "stage": "website",
+      "url": "https://www.sob.ch/unterwegs-mit-der-sob/strecken-und-liniennetz/unsere-linien",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official operator and PDF references",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-network",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.thurbo.ch/ueber-thurbo/streckennetz-ostschweiz/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Day and night network downloads",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-timetable",
+      "region": "Ostwind",
+      "stage": "timetable",
+      "url": "https://www.thurbo.ch/reisen/sbb-fahrplan/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "SBB timetable and station PDF tables",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-changes-2026",
+      "region": "Ostwind",
+      "stage": "website",
+      "url": "https://www.thurbo.ch/reisen/fahrplanwechsel/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "S3 replaces former S5 to Bregenz; identity only",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-map-2025",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.thurbo.ch/fileadmin/user_upload/PDF/Thurbo-Liniennetzplan-2025.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Historical only; changes in 2026",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "rhb-network",
+      "region": "Graubünden",
+      "stage": "network",
+      "url": "https://www.rhb.ch/de/streckennetz/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official full network PDF index; individual badges unverified",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
