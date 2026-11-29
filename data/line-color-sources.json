@@ -142,6 +142,36 @@
       "format": "historical PDF",
       "status": "exact_colors_pending",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsg-network",
+      "url": "https://www.vbsg.ch/home/fahrplaene-netzplan/linien-und-zonenplan.html",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsg-lines",
+      "url": "https://www.vbsg.ch/home/fahrplaene-netzplan/fahrplan-nach-linien.html",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zvb-2026",
+      "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/ZVB/2026/Liniennetzplan.pdf",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zvb-2027",
+      "url": "https://www.zvb.ch/fileadmin/Files/ZVB/Bilder_nach_Seitenstruktur/Fahrplan_und_Tickets/ZVB_Liniennetzplan_2027.pdf",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zvb-lines",
+      "url": "https://www.zvb.ch/fahrplan/fahrplan-zvb-2026/",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
     }
   ],
   "regions": [
@@ -163,7 +193,7 @@
     },
     {
       "name": "Ostwind",
-      "status": "pending"
+      "status": "operator_sources_found"
     },
     {
       "name": "A-Welle",
@@ -215,7 +245,7 @@
     },
     {
       "name": "Zug",
-      "status": "pending"
+      "status": "operator_sources_found"
     },
     {
       "name": "Léman Pass",
