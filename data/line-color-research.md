@@ -1,0 +1,23 @@
+# Linienfarben: Rechercheprotokoll
+
+## 2026-11-29
+Tatsächlich ausgeführte Suchanfragen:
+- Schweiz GTFS route_color Basel Bern Lausanne Lausanne TL TPG Linienfarben open data GTFS
+- Zürich GTFS routes route_color opendata download VBZ
+
+Ergebnisse:
+- https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs : ZVV-Tarifgebiet, wöchentliche Aktualisierung, routes.txt dokumentiert route_color und route_text_color; Archive 2026 und 2027 gelistet. ZIP noch nicht extrahiert.
+- https://opentransportdata.swiss/en/cookbook/timetable-cookbook/gtfs/ : nationales Betreiberverzeichnis; agency_url kann ersatzweise auf SBB zeigen.
+- https://opendata.swiss/dataset/dataset/fahrplan-2026-gtfs2020/resource/1beeeb00-217d-4542-a713-54a32f7bd652 : historischer nationaler Feed, kein aktueller Download nachgewiesen.
+- Keine zusätzliche regionale Farbquelle durch diese zwei Suchanfragen bestätigt.
+
+## Wiederholbares Verfahren (geplant)
+1. Aktuellen nationalen Feed finden, agency.txt und routes.txt als Sollbestand erfassen.
+2. Pro Betreiber offizielle Website, Open-Data-Portale, GTFS, Designmanual und Vektor-Liniennetzplan suchen. Suchbegriffe DE/FR/IT: Linienfarben, Liniennetzplan, couleur ligne, plan réseau, colori linee, mappa rete, route_color.
+3. Suchanfrage, Datum, URL, Herausgeber, Version, Lizenz, Extraktionsmethode und Ergebnis speichern. Auch erfolglose Suchanfragen protokollieren.
+4. Farben pro Quelle/Betreiber/Verkehrsmittel/route_id deduplizieren; separate Zuordnung zur nationalen ID verifizieren. Kartenfarben von Markenfarben unterscheiden. Fehlende Vordergrundfarbe als null speichern.
+5. Abdeckung anhand des Sollbestands messen: verifiziert, offiziell keine Individualfarbe, ungeklärt. Keine Schätzung als offiziellen Wert speichern.
+6. Wöchentlich Quellen erneut prüfen, Änderungen und Konflikte dokumentieren; bei Ausfall letzte gültige Daten behalten.
+7. Vollständigkeit erst melden, wenn jede aktive Linie einem belegten Status zugeordnet ist. Keine automatische Veröffentlichung ohne Freigabe.
+
+Status: Erstabgleich unvollständig; keine neuen Farbwerte in diesem Durchlauf. Quellenkatalog: line-color-sources.json.
