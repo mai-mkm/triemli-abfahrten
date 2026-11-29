@@ -1316,6 +1316,126 @@
         "evidence": "Operator and route identity reference, no color evidence; page includes future change date 2026-12-13",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "ticino-direct-BEL",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/BEL.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 4 pages; mixed 2025 and 2026 validity; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-LOC",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/LOC.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 8 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-LUG",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/LUG.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 9 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-MEN",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/MEN.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 2 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-RTV",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/RTV.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 5 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-FER",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/FER.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 2 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-current-linked-map",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.thurbo.ch/fileadmin/user_upload/1_Reisen/Reiseinfos/Thurbo-Liniennetzplan_Ostschweiz.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Direct PDF linked by current official timetable page; edition and RGB pending",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-509-2026",
+      "region": "A-Welle",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/488/4.0%20509_520OLHR1_1_Hin.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "509 valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-current-network-index",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://bogg.ch/fahrplaene-und-netz/zonen-und-netzplaene/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Current operator network index reachable",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "rhb-current-line-identity",
+      "region": "Graubünden",
+      "stage": "website",
+      "url": "https://www.rhb.ch/de/aktuelles/betriebslage/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "R1 Davos–Filisur confirmed; no color evidence",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
