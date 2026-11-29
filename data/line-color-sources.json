@@ -380,6 +380,70 @@
       "url": "https://www.zvv.ch/de/abos-und-tickets/weitere-angebote/tarifverbund-z-pass/zonen-und-zonenplaene.html",
       "status": "official_page_content_found_color_validation_pending",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "mobilis-plans",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://www.mobilis-vaud.ch/plan/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-2026",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.vmcv.ch/page/le-reseau/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-2027",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.vmcv.ch/page/horaire-2027/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-agglo",
+      "region": "Frimobil",
+      "stage": "timetable",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/horaire-par-reseaux/fribourg-agglo",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-regional",
+      "region": "Frimobil",
+      "stage": "timetable",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/horaire-par-reseaux/bus-regionaux",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-traffic",
+      "region": "Frimobil",
+      "stage": "website",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/perturbations-et-travaux/info-trafic",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-stop-clpor",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://qrcode.vmcv.ch/stops/CLPOR_1",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-stop-mxpla",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://qrcode.vmcv.ch/stops/MXPLA_1",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
     }
   ],
   "regions": [
