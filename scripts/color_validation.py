@@ -63,26 +63,40 @@ def measurements(arr, textbox, inset, radius):
         objects,n=components(eligible&np.all(arr==bg,axis=2))
         sizes=np.bincount(objects.ravel())[1:]
         if not len(sizes) or max(sizes)<16: bg=None
-    # C: spatially separated, uniform patches, no reference RGB used.
+    # C: adaptive spatial sampling in strips outside the text box.
+    # Do not choose patches by agreement with the vector or area color.
     patches=[]
-    for fy in (.2,.5,.8):
-        for fx in (.2,.5,.8):
-            x,y=round(fx*(w-1)),round(fy*(h-1))
-            if not interior[y,x] or text[y,x]: continue
-            patch=arr[max(0,y-radius):y+radius+1,max(0,x-radius):x+radius+1]
-            if np.all(patch==patch[0,0]): patches.append(tuple(patch[0,0]))
-    sample=patches[0] if len(patches)>=3 and len(set(patches))==1 else None
-    # Foreground B: stable non-background pixels within text bounds.
+    for left,top,right,bottom in ((inset,inset,x0,h-inset),
+                                  (x1,inset,w-inset,h-inset),
+                                  (inset,inset,w-inset,y0),
+                                  (inset,y1,w-inset,h-inset)):
+        if right-left<2*radius+1 or bottom-top<2*radius+1: continue
+        votes=[]
+        for fy in (.25,.5,.75):
+            for fx in (.25,.5,.75):
+                x=round(left+fx*(right-left-1)); y=round(top+fy*(bottom-top-1))
+                if not interior[y,x] or text[y,x] or not stable[y,x]: continue
+                if x-radius<left or x+radius>=right or y-radius<top or y+radius>=bottom: continue
+                votes.append(tuple(arr[y,x]))
+        if len(votes)>=2 and len(set(votes))==1: patches.append(votes[0])
+    sample=patches[0] if len(patches)>=2 and len(set(patches))==1 else None
+    # Foreground B: homogeneous interior of non-background components.
     fgmask=stable&text&interior
     fg=dominant(arr[fgmask&np.any(arr!=bg,axis=2)],8,.65) if bg is not None else None
-    # Foreground C: independent spatial subregions, excluding sampled background.
+    # Foreground C: deepest interior pixels of separated glyph components.
     votes=[]
     if sample is not None:
-        for left,right in ((x0,(x0+x1)//2),((x0+x1)//2,x1)):
-            region=(xx>=left)&(xx<right)&text&interior&stable&np.any(arr!=sample,axis=2)
-            c=dominant(arr[region],4,.65)
-            if c is not None: votes.append(c)
-    fg_sample=votes[0] if len(votes)==2 and votes[0]==votes[1] else None
+        from scipy.ndimage import label as components, distance_transform_edt
+        ink=text&interior&np.any(arr!=sample,axis=2)
+        objects,n=components(ink)
+        for k in range(1,n+1):
+            component=objects==k
+            if component.sum()<12: continue
+            distance=distance_transform_edt(component)
+            core=component&stable&(distance>=max(1.,float(distance.max())*.65))
+            vote=dominant(arr[core],3,.7)
+            if vote is not None: votes.append(vote)
+    fg_sample=votes[0] if votes and len(set(votes))==1 and sum(1 for _ in votes)>=1 else None
     return bg,sample,fg,fg_sample,len(patches)
 
 def consensus(*values):
@@ -104,7 +118,7 @@ def pdf_checks(page, labels, fills, destination):
         if not page.rect.contains(box): continue
         bg=rgb(fill["rgb"]); fg=rgb(label["text_rgb"])
         attempts=[]; passed=False
-        for scale,margin,radius in ((4,.08,1),(6,.12,1),(8,.16,2)):
+        for scale,margin,radius in ((4,.04,1),(6,.08,1),(8,.12,2)):
             pix=page.get_pixmap(matrix=fitz.Matrix(scale,scale),clip=box,colorspace=fitz.csRGB,alpha=False,annots=False)
             im=Image.frombytes("RGB",(pix.width,pix.height),pix.samples)
             if min(im.size)<8 or max(im.size)>2048: continue
@@ -132,7 +146,9 @@ def pdf_checks(page, labels, fills, destination):
             "foreground_expected":hexcolor(fg),"foreground_observed":last["foreground"]["area"],
             "background_delta_e00":last["background_delta_e00"],"foreground_delta_e00":last["foreground_delta_e00"],
             "status":"color_match_line_identity_pending" if passed else "review_required",
-            "reason":None if passed else "exact_consensus_not_reached",
+            "reason":None if passed else ("background_disagreement" if not last["background"]["exact_consensus"] else "foreground_disagreement"),
+            "background_consensus":last["background"]["exact_consensus"],
+            "foreground_consensus":last["foreground"]["exact_consensus"],
             "attempts":attempts,"successful_parameters":last if passed else None,
             "frame_status":"not_validated","line_identity_status":"pending",
             "render":"PyMuPDF RGB, opaque white, annotations excluded",
