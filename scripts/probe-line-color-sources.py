@@ -13,7 +13,20 @@ inventory_files=sorted(pathlib.Path('inventory').rglob('inventory-*.json'))
 if not inventory_files:
     raise SystemExit('National inventory missing; refusing ungrounded extraction')
 inventory=[json.loads(p.read_text()) for p in inventory_files]
-scope={'bvb-2026':('823',2026)}
+scope={'bvb-2026':('823',2026),'bernmobil-lines':('827',2026)}
+from html.parser import HTMLParser
+class PDFLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links=[]
+    def handle_starttag(self,tag,attrs):
+        if tag!='a': return
+        href=dict(attrs).get('href') or ''
+        if re.search(r'\.pdf(?:[?#]|$)',href,re.I):
+            self.links.append(href)
+timetable_indexes={'bernmobil-lines','vbsg-lines','zvb-lines','tpl-lines','tpl-line8'}
+seen_urls={s['url'] for s in sources}
+
 def inventory_matches(source,label):
     if source not in scope: return []
     agency,year=scope[source]
@@ -36,7 +49,7 @@ except StopIteration:
 except Exception as exc:
     report.append({"id":"zvv-discovery","status":"error","error":str(exc)})
 for s in sources:
-    entry={'id':s['id'],'url':s['url']}
+    entry={'id':s['id'],'url':s['url'],'stage':s.get('stage','timetable' if s['id'] in timetable_indexes else 'unclassified')}
     try:
         req=urllib.request.Request(s['url'],headers={'User-Agent':'Mozilla/5.0 (line color research)'})
         with urllib.request.urlopen(req,timeout=25) as r:
@@ -62,7 +75,7 @@ for s in sources:
                     fills=[c for c in candidates if c.get('page')==page.number+1 and c.get('kind')=='fill']
                     checks=pdf_checks(page,labels,fills,out/(s['id']+'-comparisons'))
                     for check in checks:
-                        matches=inventory_matches(s['id'],check['label'])
+                        matches=inventory_matches(s.get('parent_id',s['id']),check['label'])
                         check['inventory_candidates']=matches
                         check['line_identity_status']='unique_inventory_candidate' if len(matches)==1 else ('ambiguous' if matches else 'unresolved')
                     validation.extend(checks)
@@ -85,6 +98,20 @@ for s in sources:
             entry.update(status='gtfs_extracted',routes=len(rows),colors=len(colors))
         else:
             entry['status']='webpage_review_required'
+            if s['id'] in timetable_indexes:
+                parser_links=PDFLinks()
+                parser_links.feed(data.decode('utf-8','replace'))
+                from urllib.parse import urlsplit
+                base=entry['final_url']
+                for href in parser_links.links[:30]:
+                    url=urljoin(base,href)
+                    if urlsplit(url).scheme!='https' or urlsplit(url).netloc!=urlsplit(base).netloc or url in seen_urls:
+                        continue
+                    seen_urls.add(url)
+                    sources.append({'id':s['id']+'-pdf-'+hashlib.sha256(url.encode()).hexdigest()[:12],
+                                    'url':url,'parent_id':s['id'],'stage':'timetable'})
+                entry['discovered_pdf_count']=sum(x.get('parent_id')==s['id'] for x in sources)
+
             entry['links']=re.findall(r'href=["\']([^"\']+\.(?:zip|pdf)(?:\?[^"\']*)?)["\']',data.decode('utf-8','replace'),re.I)[:200]
     except Exception as e:
         entry.update(status='error',error=str(e))
