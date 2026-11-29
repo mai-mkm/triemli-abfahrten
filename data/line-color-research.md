@@ -48,3 +48,12 @@ Tatsächliche Suchanfragen: `site:t-l.ch plan réseau lignes Lausanne pdf`, `sit
 - transn-2026: https://www.transn.ch/fileadmin/transn/pdf/Plans/plan_reseau_2026_transN.pdf (official PDF valid 2025-12-14 to 2026-12-12)
 - tl-historical: https://www.t-l.ch/app/uploads/2024/12/N%C2%B05_En-ligne-directe-avec-les-communes_avril-2024.pdf (historical PDF)
 Wiederverwendbare Regel: Bei fehlender Linienfarbe zuerst Betreiber-Website und einzelne Linienseiten prüfen, dann aktuelle Netzpläne und deren Vektorfarben, anschließend offizielle Geodaten. Alte Pläne nur als historische Hinweise speichern; Kartenfarben nicht automatisch als Markenfarben behandeln. Quellenverzeichnis vor jeder Suche lesen und offene Betreiber priorisieren. Keine neuen exakten Farben extrahiert.
+
+## Zug und St. Gallen
+Suchanfragen: `site:stadtbus.ch Winterthur Liniennetzplan 2026 Linienfarben`; `site:vbsg.ch Liniennetzplan St Gallen 2026`; `site:zvb.ch Liniennetzplan Zug 2026`.
+- vbsg-network: https://www.vbsg.ch/home/fahrplaene-netzplan/linien-und-zonenplan.html
+- vbsg-lines: https://www.vbsg.ch/home/fahrplaene-netzplan/fahrplan-nach-linien.html
+- zvb-2026: https://www.zvb.ch/fileadmin/Files/Fahrplan/ZVB/2026/Liniennetzplan.pdf
+- zvb-2027: https://www.zvb.ch/fileadmin/Files/ZVB/Bilder_nach_Seitenstruktur/Fahrplan_und_Tickets/ZVB_Liniennetzplan_2027.pdf
+- zvb-lines: https://www.zvb.ch/fahrplan/fahrplan-zvb-2026/
+ZVB 2026 gültig bis 12.12.2026, 2027 ab 13.12.2026. VBSG: Netzplan und Linienverzeichnis. Winterthur: kein verwertbarer Treffer in dieser Suche. Exakte Farbwerte nicht extrahiert; keine neuen Farbsätze.
