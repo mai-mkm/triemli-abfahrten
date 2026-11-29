@@ -3,6 +3,16 @@ import fitz
 out=pathlib.Path('extraction'); out.mkdir(exist_ok=True)
 sources=json.loads(pathlib.Path('data/line-color-sources.json').read_text())['sources']
 report=[]
+# Discover official ZVV archive URLs from CKAN metadata, rather than only logging HTML links.
+try:
+    with urllib.request.urlopen("https://data.stadt-zuerich.ch/api/3/action/package_show?id=vbz_fahrplandaten_gtfs",timeout=30) as response:
+        metadata=json.load(response)["result"]
+    for year in (2026,2027):
+        matches=[r for r in metadata["resources"] if r.get("name","")==f"{year}_google_transit.zip"]
+        for resource in matches[:1]:
+            sources.append({"id":f"zvv-gtfs-{year}","url":resource["url"]})
+except Exception as exc:
+    report.append({"id":"zvv-discovery","status":"error","error":str(exc)})
 for s in sources:
     entry={'id':s['id'],'url':s['url']}
     try:
