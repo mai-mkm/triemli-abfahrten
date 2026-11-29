@@ -992,6 +992,78 @@
         "evidence": "Journey input form; rendered result not tested",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "travys-regional-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://admin-website-478fe4.travys.ch/app/uploads/2025/11/Travys-regional-2026-schematique.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Colored badges 615 green, 611 pink, 613 cyan, 685 magenta, 686 orange, B11 brown; TRAVYS bus strokes grey; no exact RGB",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "travys-le-chenit-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://www.communeduchenit.ch/wp-content/uploads/2026/09/2026_Seniors-en-mouvement_VDJ.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Municipal copy of Yverdon map valid 2025-12-14; not independent reproduction",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-legacy-lines",
+      "region": "A-Welle",
+      "stage": "timetable",
+      "url": "https://old.bogg.ch/fahrplaene/linien.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Legacy line list 15 main entries; sidebar differs; current validity unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-legacy-map",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://old.bogg.ch/plaene/netzplan.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Legacy map index; image and validity unverified",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "abl-public-transport",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://www.autolinee.ch/trasporto-pubblico/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "candidate",
+        "evidence": "Search index lists Quadri Orari Valle di Blenio and SBB; direct access HTTP 500",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-2027-changes",
+      "region": "ZVV",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/api/download-2153/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official 2026-11-23 notice new bus 120 effective 2026-12-13; identity only",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
