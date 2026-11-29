@@ -65,6 +65,48 @@
       "id": "ch-future-permalink",
       "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020/permalink",
       "status": "listed_download_not_tested"
+    },
+    {
+      "id": "bvb-2026",
+      "url": "https://www.bvb.ch/wp-content/bvb/dokumente/liniennetzplan/2026/Liniennetzplan_2026.pdf",
+      "format": "official PDF",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "blt-network",
+      "url": "https://www.blt.ch/mobilitaet/reisen/liniennetz-basel",
+      "format": "official index",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "bernmobil-lines",
+      "url": "https://www.bernmobil.ch/de/fahrplan-netz/fahrplan-nach-linien",
+      "format": "official line index",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbl-2026",
+      "url": "https://www.vbl.ch/fileadmin/01_vblAG/01_Fahrplaene_Netz/Fahrplaene_2026/Zonen_Netzplaene/Agglo_Luzern_A3_quer_25_web.pdf",
+      "format": "official PDF",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "postauto-network",
+      "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz",
+      "format": "official regional PDF index",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "basel-history",
+      "url": "https://www.wp.tram-bus-basel.ch/2020/04/18/linienfuehrung-und-nummerierung/",
+      "format": "secondary descriptive colors",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
     }
   ],
   "regions": [
