@@ -444,6 +444,35 @@
       "url": "https://qrcode.vmcv.ch/stops/MXPLA_1",
       "status": "official_page_content_found_color_validation_pending",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "cj-vagabond-2022",
+      "region": "Vagabond",
+      "stage": "network",
+      "url": "https://www.les-cj.ch/files/3/Reseau_CJ_A3_2022.pdf",
+      "status": "historical_color_legend_reference_only",
+      "valid_from": "2021-12-12"
+    },
+    {
+      "id": "tl-network-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://www.t-l.ch/app/uploads/2025/12/Lausanne-plan-Geographique-Jour-2025-10-01-1.pdf",
+      "status": "official_map_color_validation_pending"
+    },
+    {
+      "id": "nstcm-tpn-2026",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.nstcm.ch/2026",
+      "status": "line_images_color_validation_pending"
+    },
+    {
+      "id": "sbb-departure-posters",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.sbb.ch/it/informazioni-viaggio/traffico-ferroviario/affissi-partenze.html",
+      "status": "station_pdf_discovery_pending"
     }
   ],
   "regions": [
@@ -582,5 +611,10 @@
     "BVB": "823",
     "BLT": "37",
     "Bernmobil": "827"
-  }
+  },
+  "operator_discovery_sources": [
+    "https://www.vd.ch/mobilite/loffre-de-mobilite-a-votre-disposition/voies-ferrees",
+    "https://www.vd.ch/mobilite/loffre-de-mobilite-a-votre-disposition/bus",
+    "https://www.ticino.ch/it/ticket/partner/public-transport.html"
+  ]
 }
