@@ -107,6 +107,41 @@
       "format": "secondary descriptive colors",
       "status": "found_exact_hex_pending",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "tpl-lines",
+      "url": "https://www.tplsa.ch/3/0/newlinee-e-orari-cerca.html",
+      "format": "official line index",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpl-line8",
+      "url": "https://www.tplsa.ch/15/28/new2r-linee-orari-linea-8.html",
+      "format": "official individual line",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "transn-plans",
+      "url": "https://www.transn.ch/plans/",
+      "format": "official plan index",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "transn-2026",
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/plan_reseau_2026_transN.pdf",
+      "format": "official PDF valid 2025-12-14 to 2026-12-12",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tl-historical",
+      "url": "https://www.t-l.ch/app/uploads/2024/12/N%C2%B05_En-ligne-directe-avec-les-communes_avril-2024.pdf",
+      "format": "historical PDF",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
     }
   ],
   "regions": [
@@ -140,7 +175,7 @@
     },
     {
       "name": "Mobilis",
-      "status": "pending"
+      "status": "operator_sources_found"
     },
     {
       "name": "unireso",
@@ -152,7 +187,7 @@
     },
     {
       "name": "Onde Verte",
-      "status": "pending"
+      "status": "operator_sources_found"
     },
     {
       "name": "Vagabond",
@@ -160,7 +195,7 @@
     },
     {
       "name": "Arcobaleno",
-      "status": "pending"
+      "status": "operator_sources_found"
     },
     {
       "name": "Engadin mobil",
