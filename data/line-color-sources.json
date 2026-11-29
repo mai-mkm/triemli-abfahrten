@@ -1664,6 +1664,102 @@
         "evidence": "2026-05-02 to 2026-10-04; course numbers not verified line IDs",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "vsu-2027",
+      "region": "Bodensee",
+      "stage": "timetable",
+      "url": "https://www.bodensee-schiffe.ch/wp-content/uploads/2026/11/VSU_Fahrplan-2027-Web.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Combined seasonal timetables; no verified badge colors",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsb-downloads",
+      "region": "Bodensee",
+      "stage": "network",
+      "url": "https://www.bsb.de/de/info-service/downloads",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 overview and ferry timetable, 2027 VSU timetable",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mgb-bav-identity",
+      "region": "Wallis",
+      "stage": "website",
+      "url": "https://www.output.tu-verzeichnisse.bav.admin.ch/Pages/Licenses/About.aspx?LicenseId=116",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "R40 and R45 identities, valid through 2026-12-12; no color evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zb-downloads",
+      "region": "Zentralschweiz",
+      "stage": "timetable",
+      "url": "https://www.zentralbahn.ch/de/kennenlernen/downloadcenter",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Explicit referral to SBB for all station departure tables and maps",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-2026-national",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/de/dataset/timetablenetex_2026",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "National test dataset including ropeways; actual color fields not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-2027-national",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/de/dataset/timetablenetex_2027",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "National test dataset for 2027; actual color fields not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "national-stop-frequency",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/de/dataset/halte",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line, mode and station frequency dataset calculated January 2026; useful for identity",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "national-mode-list",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/transport-modes/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official mode and submode definitions, public-use and validity fields",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -1923,6 +2019,10 @@
         "Valposchiavo"
       ],
       "status": "Official index inspected; individual maps and RGB unverified"
+    },
+    "regionalps_rejected": {
+      "url": "https://www.regionalps.ch/data/documents/Travaux/regionalps_brochuretravaux_online.pdf",
+      "note": "Historical works brochure, uniform blue network, not current individual color evidence"
     }
   }
 }
