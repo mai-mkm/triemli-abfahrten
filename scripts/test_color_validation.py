@@ -2,7 +2,7 @@ import unittest
 import tempfile
 from pathlib import Path
 import fitz
-from color_validation import delta, roundtrip, pdf_checks
+from color_validation import delta, roundtrip, pdf_checks, consensus
 
 class ColorValidationTests(unittest.TestCase):
     def test_roundtrip(self):
@@ -10,6 +10,11 @@ class ColorValidationTests(unittest.TestCase):
         self.assertFalse(roundtrip("008DC5")["independent_reference"])
         self.assertEqual(roundtrip("bad")["status"],"invalid")
         self.assertEqual(roundtrip("")["status"],"missing")
+
+    def test_consensus(self):
+        self.assertTrue(consensus((0,141,197),(0,141,197),(0,141,197)))
+        self.assertFalse(consensus((0,141,197),(0,141,196),(0,141,197)))
+        self.assertFalse(consensus((0,141,197),None,(0,141,197)))
 
     def test_delta(self):
         self.assertAlmostEqual(delta((0,141,197),(0,141,197)),0)
@@ -32,7 +37,9 @@ class ColorValidationTests(unittest.TestCase):
             wrong=pdf_checks(page,labels,fills,Path(temp)/"wrong")
             self.assertEqual(wrong[0]["status"],"review_required")
             self.assertGreater(wrong[0]["background_delta_e00"],5)
-            self.assertEqual(pdf_checks(page,labels,fills*2,Path(temp)/"ambiguous"),[])
+            self.assertEqual(pdf_checks(page,labels,fills*2,Path(temp)/"ambiguous")[0]["reason"],"ambiguous_fill")
+            self.assertEqual(len(wrong[0]["attempts"]),3)
+            self.assertFalse(wrong[0]["attempts"][-1]["background"]["exact_consensus"])
 
 if __name__=="__main__":
     unittest.main()
