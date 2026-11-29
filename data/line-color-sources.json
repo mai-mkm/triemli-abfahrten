@@ -663,6 +663,71 @@
           }
         ]
       }
+    },
+    {
+      "id": "mbc-lines",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://m.mbc.ch/lines",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "18 published line identities, PDF network links",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mbc-live",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.mbc.ch/prochain-depart-temps-reel",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "real-time access documented, colors untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "cj-current-network",
+      "region": "Vagabond",
+      "stage": "network",
+      "url": "https://www.les-cj.ch/Voyager/Plan-et-reseau",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 timetable and network explicitly listed",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "lex-timetables",
+      "region": "Léman Pass",
+      "stage": "timetable",
+      "url": "https://www.lemanexpress.com/de/ich-reise/",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF timetables L1–L7 and network links",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "lex-network-2026",
+      "region": "Léman Pass",
+      "stage": "network",
+      "url": "https://www.lemanexpress.com/wp-content/uploads/2025/11/2025_plan_lex.pdf?x55191=",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF validity from 2025-12-14; legend shared blue regional stroke, not individual badge colors",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
