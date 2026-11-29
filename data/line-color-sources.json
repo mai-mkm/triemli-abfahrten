@@ -1808,6 +1808,32 @@
         "evidence": "Swiss profile documentation, ServiceFrame and CommonFrame; actual colors untested",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "hrdf-national-2026",
+      "stage": "machine",
+      "region": "CH",
+      "year": 2026,
+      "url": "https://data.opentransportdata.swiss/dataset/timetable-54-2026-hrdf/permalink",
+      "format": "HRDF",
+      "verification": {
+        "level": "candidate",
+        "evidence": "Official passenger dataset listed; permalink download and LINIE contents not yet tested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "hrdf-national-2027",
+      "stage": "machine",
+      "region": "CH",
+      "year": 2027,
+      "url": "https://data.opentransportdata.swiss/dataset/timetable-54-2027-hrdf/permalink",
+      "format": "HRDF",
+      "verification": {
+        "level": "candidate",
+        "evidence": "Official passenger dataset listed; permalink download and LINIE contents not yet tested",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
