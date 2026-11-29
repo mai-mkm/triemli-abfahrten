@@ -1484,6 +1484,126 @@
         "evidence": "Six day network downloads and three night network downloads; individual colors unknown",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "asm-map-index",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.asmobil.ch/oeffentlicher-verkehr/fahrplan/liniennetz-und-zonenplaene/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Six downloadable network PDFs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "asm-map-2026",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.asmobil.ch/de/assets/uploads/files/oeffentlicher-verkehr/fahrplan/liniennetz-und-zonenplaene/251214-liniennetzasm2026-asmobil.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 network map text includes S37, 72–75; exact color role untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "asm-platform-index",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.asmobil.ch/de/oeffentlicher-verkehr/fahrplan/kantenplaene/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Ten platform PDFs, Langenthal 2026 and 2027 separated",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "asm-timetable",
+      "region": "Libero",
+      "stage": "timetable",
+      "url": "https://www.asmobil.ch/de/oeffentlicher-verkehr/fahrplan/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "SBB form and static/dynamic departure table references",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "transn-online",
+      "region": "Onde Verte",
+      "stage": "timetable",
+      "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Journey form, rendered badges untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mob-timetable-2026",
+      "region": "Vaud",
+      "stage": "timetable",
+      "url": "https://support.mob.ch/hc/de-ch/articles/17789323039901-Was-sind-die-Zugfahrpl%C3%A4ne",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Download index valid 2025-12-14 through 2026-12-12",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mob-mvr-traffic",
+      "region": "Vaud",
+      "stage": "website",
+      "url": "https://trafic.mob.ch/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Operator separated filters, internal identifiers not passenger line numbers",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bls-ship-2026",
+      "region": "Bern",
+      "stage": "timetable",
+      "url": "https://www.bls-schiff.ch/sites/default/files/2025-12/fahrplan_bls_schifffahrt_2026.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Thun and Brienz seasonal timetables; course numbers not line IDs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "sgv-winter-2026",
+      "region": "Passepartout",
+      "stage": "timetable",
+      "url": "https://www.lakelucerne.ch/fileadmin/user_upload/PDF/Ihr_Schifffahrts-Erlebnis/Fahrplan_Preise/Fahrplan/Saisonaler_Fahrplan/Fahrplan_Winter_19.10-12.12.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Explicit line 3600 distinct from course numbers; valid 2026-10-19 through 2026-12-12",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zsg-traffic",
+      "region": "ZVV",
+      "stage": "timetable",
+      "url": "https://cdn.zsg.ch/de/verkehrslage/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Special timetable through 2026-12-31 and from 2027-01-01, colors unknown",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
