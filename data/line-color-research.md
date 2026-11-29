@@ -29,3 +29,13 @@ Nationaler Sollbestand, historischer Snapshot 2026-09-09, 235.9 MB: https://data
 ## Weitere Suche 2026-11-29
 Suchanfragen: `GTFS Switzerland regional route_color TPG TL Lugano Basel Bernmobil open data couleurs lignes GTFS`; `site:data.stadt-zuerich.ch vbz fahrplandaten gtfs download zip`.
 TPG dokumentiert GetLinesColors (JSON/XML, lineCode und hexa, aktueller Betriebstag): https://www.tpg.ch/sites/default/files/2019-11/Opendata_tpg_documentation_utilisateurs_v12.pdf . Live-Zugriff nicht geprüft; Beispielwerte nicht übernehmen. geOps bietet nach Verkehrsmittel getrennte nationale Feeds: https://gtfs.geops.ch/ . Transitland nennt nationale Permalinks 2026 und 2027: https://www.transit.land/data/feeds/f-u0-switzerland . Keine neuen extrahierten Farben.
+
+## Betreiber-Websuche 2026-11-29
+Suchanfragen: `site:bvb.ch Liniennetzplan Basel Linienfarben tram PDF`; `site:bernmobil.ch Liniennetzplan Bern PDF Linien`; `site:t-l.ch plan réseau lignes couleurs Lausanne`; `site:vbl.ch Liniennetzplan Luzern PDF`.
+- bvb-2026: https://www.bvb.ch/wp-content/bvb/dokumente/liniennetzplan/2026/Liniennetzplan_2026.pdf (official PDF); keine exakten HEX-Werte extrahiert.
+- blt-network: https://www.blt.ch/mobilitaet/reisen/liniennetz-basel (official index); keine exakten HEX-Werte extrahiert.
+- bernmobil-lines: https://www.bernmobil.ch/de/fahrplan-netz/fahrplan-nach-linien (official line index); keine exakten HEX-Werte extrahiert.
+- vbl-2026: https://www.vbl.ch/fileadmin/01_vblAG/01_Fahrplaene_Netz/Fahrplaene_2026/Zonen_Netzplaene/Agglo_Luzern_A3_quer_25_web.pdf (official PDF); keine exakten HEX-Werte extrahiert.
+- postauto-network: https://www.postauto.ch/de/fahrplan-und-netz/liniennetz (official regional PDF index); keine exakten HEX-Werte extrahiert.
+- basel-history: https://www.wp.tram-bus-basel.ch/2020/04/18/linienfuehrung-und-nummerierung/ (secondary descriptive colors); keine exakten HEX-Werte extrahiert.
+Lausanne: Suchresultat von 2022 nicht als aktueller Farbnachweis geeignet. Basel: sekundäre Quelle nennt Farbgruppen und Schriftfarben, keine exakten HEX-Werte. Keine neuen verifizierten Farbwerte.
