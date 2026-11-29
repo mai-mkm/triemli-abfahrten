@@ -2,6 +2,7 @@ import json, urllib.request, hashlib, pathlib, re, csv, io, zipfile
 import tempfile, shutil
 import fitz
 from netex_color_probe import inspect_archive
+from hrdf_color_probe import inspect_hrdf
 from color_validation import pdf_checks, roundtrip
 import argparse
 from urllib.parse import urljoin
@@ -103,7 +104,11 @@ for s in sources:
         elif signature.startswith(b'PK'):
             with zipfile.ZipFile(archive_path) as z:
                 if 'routes.txt' not in z.namelist():
-                    if any(n.lower().endswith('.xml') for n in z.namelist()):
+                    if any(n.rsplit('/',1)[-1].upper()=='LINIE' for n in z.namelist()):
+                        candidates=inspect_hrdf(z)
+                        (out/(s['id']+'-hrdf.json')).write_text(json.dumps(candidates,indent=2))
+                        entry.update(status='hrdf_candidates_identity_pending',colors=len(candidates))
+                    elif any(n.lower().endswith('.xml') for n in z.namelist()):
                         candidates=inspect_archive(z)
                         (out/(s['id']+'-netex.json')).write_text(json.dumps(candidates,indent=2))
                         entry.update(status='netex_candidates_identity_pending',colors=len(candidates))
