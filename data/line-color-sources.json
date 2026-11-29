@@ -1760,6 +1760,54 @@
         "evidence": "Official mode and submode definitions, public-use and validity fields",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "lnm-season-2026",
+      "region": "Neuchâtel",
+      "stage": "timetable",
+      "url": "https://www.lnm.ch/files/2/LNM_Affiche%20horaire%202026_WEB_FR-DE-FINAL_R.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official seasonal timetable and map; course numbers not verified line IDs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "lnm-timetable-index",
+      "region": "Neuchâtel",
+      "stage": "timetable",
+      "url": "https://www.lnm.ch/?id=11&page=horaire",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official seasonal 2026 timetable index",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-cableways-beta",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/dataset/seilbahnen-netex",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Partial supplementary cableway and ski lift dataset; colors untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-swiss-cookbook",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://opentransportdata.swiss/de/cookbook/timetable-cookbook/netex/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Swiss profile documentation, ServiceFrame and CommonFrame; actual colors untested",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -2023,6 +2071,19 @@
     "regionalps_rejected": {
       "url": "https://www.regionalps.ch/data/documents/Travaux/regionalps_brochuretravaux_online.pdf",
       "note": "Historical works brochure, uniform blue network, not current individual color evidence"
+    },
+    "final_review_2026_11_29": {
+      "status": "incomplete",
+      "remaining": [
+        "MGB individual badge colors",
+        "Zentralbahn individual badge colors",
+        "RegionAlps current map",
+        "RhB individual badge colors",
+        "NeTEx actual color field inspection",
+        "SBB online rendered badge extraction",
+        "national line coverage measurement"
+      ],
+      "sbb_posters_scope": "Official SBB poster page explicitly excludes stations operated by other rail companies; online journey fallback remains mandatory"
     }
   }
 }
