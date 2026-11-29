@@ -579,6 +579,90 @@
         "evidence": "Official timetable icons; downloadable assets; product-brand icons must not be recolored.",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "zvv-design-manual-2012",
+      "region": "ZVV",
+      "stage": "machine",
+      "url": "https://www.zvv.ch/content/dam/zvv/stako/haltestelle/ZVV%20Design%20Manual%20Info%202011.pdf",
+      "status": "official_numeric_specification_historical_conflicts_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "page": 12,
+        "edition": "2012-10-31",
+        "note": "RGB and HTML columns disagree in multiple rows; preserve separately, do not promote to current validated colors.",
+        "examples": [
+          {
+            "lines": [
+              "2",
+              "15",
+              "304",
+              "743"
+            ],
+            "rgb": [
+              226,
+              10,
+              22
+            ],
+            "html": "#E2001A",
+            "foreground": "white"
+          },
+          {
+            "lines": [
+              "3",
+              "11",
+              "302",
+              "760"
+            ],
+            "rgb": [
+              0,
+              137,
+              47
+            ],
+            "html": "#009932",
+            "foreground": "white"
+          },
+          {
+            "lines": [
+              "7"
+            ],
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "html": "#000000",
+            "foreground": "white"
+          },
+          {
+            "lines": [
+              "8",
+              "301",
+              "752"
+            ],
+            "rgb": [
+              138,
+              181,
+              31
+            ],
+            "html": "#B1C800",
+            "foreground": "black"
+          },
+          {
+            "lines": [
+              "12"
+            ],
+            "rgb": [
+              94,
+              179,
+              219
+            ],
+            "html": "#5EB3DB",
+            "foreground": "black"
+          }
+        ]
+      }
     }
   ],
   "regions": [
