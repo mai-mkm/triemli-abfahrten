@@ -1,0 +1,99 @@
+{
+  "sources": [
+    {
+      "id": "zvv",
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs",
+      "license": "CC0",
+      "status": "schema_verified",
+      "format": "GTFS",
+      "fields": [
+        "route_color",
+        "route_text_color"
+      ]
+    },
+    {
+      "id": "ch",
+      "url": "https://opentransportdata.swiss/de/cookbook/timetable-cookbook/gtfs/",
+      "status": "no_color_fields"
+    }
+  ],
+  "regions": [
+    {
+      "name": "ZVV",
+      "status": "schema_verified"
+    },
+    {
+      "name": "TNW",
+      "status": "pending"
+    },
+    {
+      "name": "Libero",
+      "status": "pending"
+    },
+    {
+      "name": "Passepartout",
+      "status": "pending"
+    },
+    {
+      "name": "Ostwind",
+      "status": "pending"
+    },
+    {
+      "name": "A-Welle",
+      "status": "pending"
+    },
+    {
+      "name": "Z-Pass",
+      "status": "pending"
+    },
+    {
+      "name": "Mobilis",
+      "status": "pending"
+    },
+    {
+      "name": "unireso",
+      "status": "pending"
+    },
+    {
+      "name": "Frimobil",
+      "status": "pending"
+    },
+    {
+      "name": "Onde Verte",
+      "status": "pending"
+    },
+    {
+      "name": "Vagabond",
+      "status": "pending"
+    },
+    {
+      "name": "Arcobaleno",
+      "status": "pending"
+    },
+    {
+      "name": "Engadin mobil",
+      "status": "pending"
+    },
+    {
+      "name": "TransReno",
+      "status": "pending"
+    },
+    {
+      "name": "FlexTax",
+      "status": "pending"
+    },
+    {
+      "name": "Schwyz",
+      "status": "pending"
+    },
+    {
+      "name": "Zug",
+      "status": "pending"
+    },
+    {
+      "name": "Léman Pass",
+      "status": "pending"
+    }
+  ],
+  "records": []
+}
