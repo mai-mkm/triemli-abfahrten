@@ -788,6 +788,66 @@
         "evidence": "2026 stop timetables and timetable booklet",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "vzo-map-2026",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.vzo.ch/files/files/Liniennetz-VZO-als-PDF.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "arl-map",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://m3.ti.ch/DT/dstm/sm/temi/trasporti/doc_schemi/LUG.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Cantonal map lines 19 441 461 462, valid from 2024-12-15; current validity unresolved",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-bus-map",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.szu.ch/de/api/download-1591/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF titled Liniennetz 2025; validity unresolved",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "tpc-timetable-2026",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://tpc.ch/horaires-et-plans-tpc-trains-bus-mobichablais/horaires-a-telecharger/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Rail and bus downloadable timetables valid through 2026-12-12",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "abl-faq",
+      "region": "Arcobaleno",
+      "stage": "website",
+      "url": "https://autolinee.ch/faq/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "candidate",
+        "evidence": "Operator explicitly recommends SBB and own live timetable; not itself a color source",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
@@ -1008,6 +1068,19 @@
       "url": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/streckennetz-netzplaene.html",
       "verified": "2026-11-29",
       "note": "National network and long-distance line map PDFs confirmed; interactive journey symbols remain untested"
-    }
+    },
+    "abl": {
+      "live_candidate": "https://abl-bs.teqmonitoring.com/",
+      "sbb": "https://www.sbb.ch/it",
+      "evidence": "https://autolinee.ch/faq/"
+    },
+    "remaining_operator_gaps": [
+      "BSU",
+      "BOGG",
+      "TRAVYS",
+      "ABL direct color source",
+      "SZU current railway symbols",
+      "ARL current validity"
+    ]
   }
 }
