@@ -11,22 +11,71 @@ on:
 permissions:
   contents: read
 jobs:
-  extract:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      sources: ${{ steps.matrix.outputs.sources }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: matrix
+        run: |
+          python -c 'import json; d=json.load(open("data/line-color-sources.json")); print("sources="+json.dumps(sorted({s["id"] for s in d["sources"]})))' >> "$GITHUB_OUTPUT"
+  inventory:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
-          ref: feature/line-color-catalog
+          python-version: '3.12'
+      - run: python scripts/build-line-inventory.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: national-inventory
+          path: extraction/
+  extract:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ${{ fromJSON(needs.plan.outputs.sources) }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install pymupdf
-      - run: python scripts/build-line-inventory.py
-        continue-on-error: true
-      - run: python scripts/probe-line-color-sources.py
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: line-color-evidence
+          name: evidence-${{ matrix.source }}
           path: extraction/
+  summarize:
+    needs: [inventory, extract]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: evidence
+      - run: |
+          python - <<'PY'
+          import json,pathlib
+          rows=[]
+          for p in sorted(pathlib.Path('evidence').rglob('*-report.json')):
+              rows.extend(json.loads(p.read_text()))
+          pathlib.Path('summary.json').write_text(json.dumps(rows,indent=2))
+          print(json.dumps(rows,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extraction-summary
+          path: summary.json
