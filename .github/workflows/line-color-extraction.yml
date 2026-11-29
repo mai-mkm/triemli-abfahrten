@@ -14,12 +14,23 @@ jobs:
   plan:
     runs-on: ubuntu-latest
     outputs:
-      sources: ${{ steps.matrix.outputs.sources }}
+      machine: ${{ steps.matrix.outputs.machine }}
+      timetable: ${{ steps.matrix.outputs.timetable }}
+      network: ${{ steps.matrix.outputs.network }}
+      website: ${{ steps.matrix.outputs.website }}
     steps:
       - uses: actions/checkout@v4
       - id: matrix
         run: |
-          python -c 'import json; d=json.load(open("data/line-color-sources.json")); print("sources="+json.dumps(sorted({s["id"] for s in d["sources"]})))' >> "$GITHUB_OUTPUT"
+          python - <<'PY'
+          import json, os
+          sources=json.load(open("data/line-color-sources.json"))["sources"]
+          legacy={"machine":["zvv","ch","geops-inventory","ch-current-permalink","ch-future-permalink","tpg-api-doc","sitg-tpg-tram","sitg-tpg-limited"],"timetable":["bernmobil-lines","tpl-lines","tpl-line8","vbsg-lines","zvb-lines"],"network":["bvb-night","tpg-map-2027","bvb-2026","blt-network","vbl-2026","postauto-network","transn-plans","transn-2026","vbsg-network","zvb-2026","zvb-2027"],"website":["basel-history","tl-historical"]}
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for stage, ids in legacy.items():
+                  selected=sorted(set(ids)|{s["id"] for s in sources if s.get("stage")==stage})
+                  print(stage+"="+json.dumps(selected),file=f)
+          PY
   inventory:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -49,14 +60,14 @@ jobs:
           name: national-coverage-audit
           path: audit/
   machine:
-    needs: [inventory]
+    needs: [plan, inventory]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 10
       matrix:
-        source: ["zvv","ch","geops-inventory","ch-current-permalink","ch-future-permalink","tpg-api-doc","sitg-tpg-tram","sitg-tpg-limited"]
+        source: ${{ fromJSON(needs.plan.outputs.machine) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -77,14 +88,14 @@ jobs:
           name: evidence-${{ matrix.source }}
           path: extraction/
   timetable:
-    needs: [inventory, machine]
+    needs: [plan, inventory, machine]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 10
       matrix:
-        source: ["bernmobil-lines","tpl-lines","tpl-line8","vbsg-lines","zvb-lines"]
+        source: ${{ fromJSON(needs.plan.outputs.timetable) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -109,14 +120,14 @@ jobs:
           name: evidence-${{ matrix.source }}
           path: extraction/
   network:
-    needs: [inventory, timetable]
+    needs: [plan, inventory, timetable]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 10
       matrix:
-        source: ["bvb-night","tpg-map-2027","bvb-2026","blt-network","vbl-2026","postauto-network","transn-plans","transn-2026","vbsg-network","zvb-2026","zvb-2027"]
+        source: ${{ fromJSON(needs.plan.outputs.network) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -141,14 +152,14 @@ jobs:
           name: evidence-${{ matrix.source }}
           path: extraction/
   website:
-    needs: [inventory, network]
+    needs: [plan, inventory, network]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     strategy:
       fail-fast: false
       max-parallel: 10
       matrix:
-        source: ["basel-history","tl-historical"]
+        source: ${{ fromJSON(needs.plan.outputs.website) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
