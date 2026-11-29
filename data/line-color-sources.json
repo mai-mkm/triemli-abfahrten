@@ -1604,6 +1604,66 @@
         "evidence": "Special timetable through 2026-12-31 and from 2027-01-01, colors unknown",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "tmr-timetable-2026",
+      "region": "Wallis",
+      "stage": "timetable",
+      "url": "https://www.tmrsa.ch/horaires/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2025-12-14 to 2026-12-12; R85, 201,203,210,211,241–243,251–253,271–273, Verbier 1–7; individual colors unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "tmr-network",
+      "region": "Wallis",
+      "stage": "network",
+      "url": "https://www.tmrsa.ch/plan-du-reseau/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official schematic network map download; image not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "cgn-timetable",
+      "region": "Genfersee",
+      "stage": "timetable",
+      "url": "https://www.cgn.ch/de/horaires-billets",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "N1–N4 and general 2026 PDF link; RGB unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsg-downloads",
+      "region": "Bern",
+      "stage": "network",
+      "url": "https://www.bielersee.ch/downloads",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Five maps and seasonal timetable downloads 2026/2027",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsg-summer-2026",
+      "region": "Bern",
+      "stage": "timetable",
+      "url": "https://www.bielersee.ch/fileadmin/bielersee/dokumente/Downloads/Fahrplan/2026_WEB_BSG_Fahrplan_Sommer_20250926.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026-05-02 to 2026-10-04; course numbers not verified line IDs",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
