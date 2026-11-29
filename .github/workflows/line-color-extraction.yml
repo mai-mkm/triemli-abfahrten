@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install pymupdf
+      - run: python scripts/build-line-inventory.py
+        continue-on-error: true
       - run: python scripts/probe-line-color-sources.py
       - uses: actions/upload-artifact@v4
         if: always()
