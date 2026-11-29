@@ -1,4 +1,5 @@
 import json, urllib.request, hashlib, pathlib, re, csv, io, zipfile
+import tempfile, shutil
 import fitz
 from netex_color_probe import inspect_archive
 from color_validation import pdf_checks, roundtrip
@@ -51,16 +52,29 @@ except Exception as exc:
     report.append({"id":"zvv-discovery","status":"error","error":str(exc)})
 for s in sources:
     entry={'id':s['id'],'url':s['url'],'stage':s.get('stage','timetable' if s['id'] in timetable_indexes else 'unclassified')}
+    tmp=None
     try:
         req=urllib.request.Request(s['url'],headers={'User-Agent':'Mozilla/5.0 (line color research)'})
-        with urllib.request.urlopen(req,timeout=25) as r:
-            data=r.read(300_000_001); entry['final_url']=r.url.split('?')[0]
-        if len(data)>300_000_000: raise ValueError('size limit')
-        entry['sha256']=hashlib.sha256(data).hexdigest()
-        if data.startswith(b'%PDF'):
+        tmp=tempfile.TemporaryDirectory()
+        archive_path=pathlib.Path(tmp.name)/'download'
+        digest=hashlib.sha256()
+        size=0
+        with urllib.request.urlopen(req,timeout=60) as r, archive_path.open('wb') as f:
+            entry['final_url']=r.url.split('?')[0]
+            while chunk:=r.read(1024*1024):
+                size+=len(chunk)
+                if size>8_000_000_000 or shutil.disk_usage(tmp.name).free<512_000_000:
+                    raise ValueError('download exceeds disk safety limit')
+                digest.update(chunk)
+                f.write(chunk)
+        entry['sha256']=digest.hexdigest()
+        entry['bytes']=size
+        with archive_path.open('rb') as f:
+            signature=f.read(4)
+        if signature.startswith(b'%PDF'):
             candidates=[]
             validation=[]
-            with fitz.open(stream=data,filetype='pdf') as doc:
+            with fitz.open(str(archive_path),filetype='pdf') as doc:
                 for page in doc:
                     for block in page.get_text('dict')['blocks']:
                         for line in block.get('lines',[]):
@@ -86,8 +100,8 @@ for s in sources:
             (out/(s['id']+'.json')).write_text(json.dumps(candidates))
             entry['status']='pdf_candidates_require_line_assignment'
             entry['candidates']=len(candidates)
-        elif data.startswith(b'PK'):
-            with zipfile.ZipFile(io.BytesIO(data)) as z:
+        elif signature.startswith(b'PK'):
+            with zipfile.ZipFile(archive_path) as z:
                 if 'routes.txt' not in z.namelist():
                     if any(n.lower().endswith('.xml') for n in z.namelist()):
                         candidates=inspect_archive(z)
@@ -108,6 +122,8 @@ for s in sources:
             (out/(s['id']+'.json')).write_text(json.dumps(colors))
             entry.update(status='gtfs_extracted',routes=len(rows),colors=len(colors))
         else:
+            if size>30_000_000: raise ValueError('non-archive document exceeds inspection limit')
+            data=archive_path.read_bytes()
             entry['status']='webpage_review_required'
             if s['id'] in timetable_indexes:
                 parser_links=PDFLinks()
@@ -126,5 +142,7 @@ for s in sources:
             entry['links']=re.findall(r'href=["\']([^"\']+\.(?:zip|pdf)(?:\?[^"\']*)?)["\']',data.decode('utf-8','replace'),re.I)[:200]
     except Exception as e:
         entry.update(status='error',error=str(e))
+    finally:
+        if tmp is not None: tmp.cleanup()
     report.append(entry)
     (out/(args.source+'-report.json')).write_text(json.dumps(report,indent=2))
