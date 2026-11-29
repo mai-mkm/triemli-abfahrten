@@ -1160,6 +1160,66 @@
         "evidence": "Official full network PDF index; individual badges unverified",
         "individual_line_rgb_verified": false
       }
+    },
+    {
+      "id": "zvv-sbahn-vbz-2026",
+      "stage": "network",
+      "url": "https://www.stadt-zuerich.ch/content/dam/vbz/de/fahrplan/liniennetzplaene/liniennetzplaene-2026/Liniennetzplan_S-Bahn_Ganzer_Verbund.pdf",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official map valid 2025-12-14 with colored line numbers including S4 S10",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-selnau-timetable-2026",
+      "stage": "timetable",
+      "url": "https://online.fahrplaninfo.zvv.ch/frame_hst3.php?%24hstName=Z%EF%BF%BDrich%2C+Bahnhof+Selnau&hstNr=2551&lang=de",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "S4 S10 SN4 listed with validity 2025-12-14 to 2026-12-12; badge extraction untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-regional-22-2026",
+      "stage": "network",
+      "url": "https://www.zvv.ch/content/dam/zvv/publikationen/netzpl%C3%A4ne/regionalnetzplaene/22-regionalnetz.pdf",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official regional map with S4 and other lines, valid 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-s4-alternative",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/hb/fahrgaeste-s4/",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official alternative route information; graphic extraction untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-s10-alternative",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/hb/fahrgaeste-s10/",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official alternative route information; graphic extraction untested",
+        "individual_line_rgb_verified": false
+      }
     }
   ],
   "regions": [
