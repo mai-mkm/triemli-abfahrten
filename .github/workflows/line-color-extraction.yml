@@ -3,6 +3,8 @@ on:
   push:
     branches: [feature/line-color-catalog]
     paths: ['.github/workflows/line-color-extraction.yml', 'scripts/**', 'data/line-color-sources.json']
+  pull_request:
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: '23 6 * * 1'
