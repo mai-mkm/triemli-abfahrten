@@ -473,6 +473,28 @@
       "stage": "timetable",
       "url": "https://www.sbb.ch/it/informazioni-viaggio/traffico-ferroviario/affissi-partenze.html",
       "status": "station_pdf_discovery_pending"
+    },
+    {
+      "id": "sbb-online-timetable",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.sbb.ch/de/planen/reise",
+      "status": "interactive_rendering_pending",
+      "scope": "missing line colors only",
+      "identity": "operator + mode + line + timetable year",
+      "color_policy": "SBB display color candidate only; reject generic category colors; never overwrite verified operator colors"
+    },
+    {
+      "id": "national-hrdf-linie",
+      "region": "national",
+      "stage": "machine",
+      "url": "https://opentransportdata.swiss/en/cookbook/timetable-cookbook/hafas-rohdaten-format-hrdf/",
+      "status": "documentation_verified_download_and_parse_pending",
+      "fields": [
+        "K",
+        "F",
+        "B"
+      ]
     }
   ],
   "regions": [
@@ -616,5 +638,10 @@
     "https://www.vd.ch/mobilite/loffre-de-mobilite-a-votre-disposition/voies-ferrees",
     "https://www.vd.ch/mobilite/loffre-de-mobilite-a-votre-disposition/bus",
     "https://www.ticino.ch/it/ticket/partner/public-transport.html"
-  ]
+  ],
+  "sbb_timetable_discovery": {
+    "deep_link_documentation": "https://company.sbb.ch/content/dam/internet/corporate/downloads/de/sbb-als-geschaeftspartner/dienstleistungen/fahrplanintegration/Deep_Linking_SBB_Fahrplan.pdf.sbbdownload.pdf",
+    "identity_reference": "https://opentransportdata.swiss/de/cookbook/open-journey-planner-ojp-landing-page/ojpstopeventrequest/",
+    "strategy": "Select representative adjacent stops per missing inventory line; query operating day; verify operator, mode, line and direction; inspect computed CSS and SVG; compare generic category styling and independent operator evidence; respect rate limits and access terms."
+  }
 }
