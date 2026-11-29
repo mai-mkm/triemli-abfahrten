@@ -1,5 +1,6 @@
 import json, urllib.request, hashlib, pathlib, re, csv, io, zipfile
 import fitz
+from netex_color_probe import inspect_archive
 from color_validation import pdf_checks, roundtrip
 import argparse
 from urllib.parse import urljoin
@@ -87,6 +88,16 @@ for s in sources:
             entry['candidates']=len(candidates)
         elif data.startswith(b'PK'):
             with zipfile.ZipFile(io.BytesIO(data)) as z:
+                if 'routes.txt' not in z.namelist():
+                    if any(n.lower().endswith('.xml') for n in z.namelist()):
+                        candidates=inspect_archive(z)
+                        (out/(s['id']+'-netex.json')).write_text(json.dumps(candidates,indent=2))
+                        entry.update(status='netex_candidates_identity_pending',colors=len(candidates))
+                    else:
+                        entry.update(status='unsupported_archive',members=z.namelist()[:30])
+                    report.append(entry)
+                    (out/(args.source+'-report.json')).write_text(json.dumps(report,indent=2))
+                    continue
                 rows=list(csv.DictReader(io.TextIOWrapper(z.open('routes.txt'),encoding='utf-8-sig')))
             colors=[r for r in rows if re.fullmatch(r'[0-9A-Fa-f]{6}',r.get('route_color') or '')]
             for row in colors:
