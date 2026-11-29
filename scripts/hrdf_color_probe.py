@@ -31,4 +31,38 @@ def inspect_hrdf(archive):
         with archive.open(name) as stream:
             rows=parse_linie(raw.decode("utf-8",errors="replace") for raw in stream)
         result.extend(dict(row,file=name) for row in rows)
+    wanted={r['hrdf_line_id'] for r in result}
+    files=[n for n in archive.namelist() if n.rsplit('/',1)[-1].upper()=='FPLAN']
+    if wanted and len(files)==1:
+        with archive.open(files[0]) as stream:
+            matches=fplan_candidates((raw.decode('utf-8',errors='replace') for raw in stream),wanted)
+        for row in result:
+            row['fplan_candidates']=matches.get(row['hrdf_line_id'],[])
     return result
+
+def fplan_candidates(lines, wanted):
+    """Only explicit LINIE references; retain mode ambiguity and section bounds."""
+    result=defaultdict(set)
+    operator=None
+    modes=set()
+    refs=[]
+    def flush():
+        if operator:
+            for key,bounds in refs:
+                result[key].add((operator,tuple(sorted(modes)),bounds))
+    for raw in lines:
+        line=raw.split("%",1)[0].rstrip()
+        if line.startswith("*Z "):
+            flush()
+            operator=line[9:15].strip()
+            modes=set()
+            refs=[]
+        elif line.startswith("*G ") and operator:
+            mode=line[3:6].strip()
+            if mode: modes.add(mode)
+        elif line.startswith("*L ") and operator:
+            ref=line[3:11].strip()
+            if ref.startswith("#") and ref[1:] in wanted:
+                refs.append((ref[1:],line[11:].strip()))
+    flush()
+    return {k:[{"tu_code":op,"mode_candidates":list(m),"section":b} for op,m,b in sorted(v)] for k,v in result.items()}
