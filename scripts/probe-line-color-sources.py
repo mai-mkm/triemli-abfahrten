@@ -9,6 +9,19 @@ args=parser.parse_args()
 out=pathlib.Path('extraction'); out.mkdir(exist_ok=True)
 sources=[s for s in json.loads(pathlib.Path('data/line-color-sources.json').read_text())['sources'] if s['id']==args.source]
 report=[]
+inventory_files=sorted(pathlib.Path('inventory').rglob('inventory-*.json'))
+if not inventory_files:
+    raise SystemExit('National inventory missing; refusing ungrounded extraction')
+inventory=[json.loads(p.read_text()) for p in inventory_files]
+scope={'bvb-2026':('823',2026)}
+def inventory_matches(source,label):
+    if source not in scope: return []
+    agency,year=scope[source]
+    return [{'year':d['year'],'agency_id':agency,**r}
+            for d in inventory if d['year']==year
+            for op in d['operators'] if op['agency']['agency_id']==agency
+            for r in op['routes'] if str(r.get('line','')).strip()==label.strip()]
+
 # Discover official ZVV archive URLs from CKAN metadata, rather than only logging HTML links.
 try:
     if args.source!='zvv': raise StopIteration
@@ -47,7 +60,12 @@ for s in sources:
                                 candidates.append({'page':page.number+1,'kind':color,'bbox':list(p['rect']),'rgb':''.join(f'{round(x*255):02X}' for x in c)})
                     labels=[c for c in candidates if c.get('page')==page.number+1 and 'label' in c]
                     fills=[c for c in candidates if c.get('page')==page.number+1 and c.get('kind')=='fill']
-                    validation.extend(pdf_checks(page,labels,fills,out/(s['id']+'-comparisons')))
+                    checks=pdf_checks(page,labels,fills,out/(s['id']+'-comparisons'))
+                    for check in checks:
+                        matches=inventory_matches(s['id'],check['label'])
+                        check['inventory_candidates']=matches
+                        check['line_identity_status']='unique_inventory_candidate' if len(matches)==1 else ('ambiguous' if matches else 'unresolved')
+                    validation.extend(checks)
             (out/(s['id']+'-validation.json')).write_text(json.dumps(validation,indent=2))
             entry['color_checks']=len(validation)
             entry['color_matches']=sum(v['status']=='color_match_line_identity_pending' for v in validation)
