@@ -1,0 +1,10 @@
+# Line color validation procedure
+
+Complete VBZ before advancing to other operators. Distinguish VBZ operator from ZVV association. Maintain a dated inventory of active lines by operator, mode, line and timetable year; prefer SLNID. Include tram, trolleybus, bus and night services; record shared operations and exceptions. Never infer active service from a historical palette.
+
+1. Preserve existing records and provenance, without upgrading their status. Keep printed RGB and HTML definitions separate; flag conflicts.
+2. Obtain current official machine-readable definitions, then operator timetable pictograms, SBB online timetable, network maps and operator website. Record exact URL, validity, artifact hash and extraction coordinates. Use historical manuals as comparison only.
+3. Verify line identity independently of color using metadata, OCR or vector text and timetable inventory. Distinguish badge fill, foreground, frame and network stroke. For raster badges require agreement of pixel majority (>50% of badge), edge-interior sampling and segmentation; otherwise seek alternate evidence. For vector colors preserve original color space and conversion. Compare monochrome badges against network maps; genuine black is permitted.
+4. Require independent current corroboration before promotion to validated. Preserve user-approved visual evidence with its source and date; if unavailable, mark provenance pending. Do not invent RGB or foreground. Record explicit reasons for conflicts, unavailable sources and lines with no individual color.
+5. Report coverage against the actual inventory, not source count: validated, unresolved, no individual color, historical only. Completion requires every active line accounted for and every claimed color validated; unresolved lines prevent declaring full validation.
+6. Improve methods using regression fixtures for each failure, compare before/after results, and version changes. Never overwrite validated evidence silently. Export only validated compact data to the app after explicit approval; no merge or deployment without approval.
