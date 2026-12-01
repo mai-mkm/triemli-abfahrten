@@ -119,6 +119,10 @@ for s in sources:
                     continue
                 rows=list(csv.DictReader(io.TextIOWrapper(z.open('routes.txt'),encoding='utf-8-sig')))
             colors=[r for r in rows if re.fullmatch(r'[0-9A-Fa-f]{6}',r.get('route_color') or '')]
+            # Preserve the full inventory, including missing or malformed colors.
+            (out/(s['id']+'-inventory.json')).write_text(json.dumps(rows,indent=2))
+            entry['missing_background']=sum(not re.fullmatch(r'[0-9A-Fa-f]{6}',r.get('route_color') or '') for r in rows)
+            entry['missing_foreground']=sum(not re.fullmatch(r'[0-9A-Fa-f]{6}',r.get('route_text_color') or '') for r in rows)
             for row in colors:
                 row['background_validation']=roundtrip(row.get('route_color'))
                 row['foreground_validation']=roundtrip(row.get('route_text_color'))
