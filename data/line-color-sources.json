@@ -1858,6 +1858,12 @@
       "status": "candidate",
       "checked": "2026-11-29",
       "notes": "Shared Libero network: identify operator and color role independently; mandatory monochrome cross-check."
+    },
+    {
+      "id": "existing-app-zvv-palette",
+      "url": "https://github.com/mai-mkm/triemli-abfahrten/blob/main/index.html",
+      "format": "JavaScript palette",
+      "status": "existing_application_historical_manual"
     }
   ],
   "regions": [
@@ -1988,6 +1994,336 @@
       "foreground": null,
       "source": "sitg-tpg-tram",
       "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "existing-app-zvv-palette:2",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "2",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:15",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "15",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:304",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "304",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:743",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "743",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:3",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "3",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:11",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "11",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:302",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "302",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:760",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "760",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:4",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "4",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:9",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "9",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:303",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "303",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:751",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "751",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:5",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "5",
+      "background": "#955C23",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:305",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "305",
+      "background": "#955C23",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:6",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "6",
+      "background": "#DDA245",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:307",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "307",
+      "background": "#DDA245",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:7",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "7",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:8",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "8",
+      "background": "#B1C800",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:301",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "301",
+      "background": "#B1C800",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:752",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "752",
+      "background": "#B1C800",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:10",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "10",
+      "background": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:308",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "308",
+      "background": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:748",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "748",
+      "background": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:12",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "12",
+      "background": "#5EB3DB",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:13",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "13",
+      "background": "#FFD500",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:306",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "306",
+      "background": "#FFD500",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:14",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "14",
+      "background": "#008DC5",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:309",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "309",
+      "background": "#008DC5",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:16",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "16",
+      "background": "#103752",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:17",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "17",
+      "background": "#8E224D",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
     }
   ],
   "agency_ids": {
