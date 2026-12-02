@@ -1,0 +1,28 @@
+name: VBZ batch evidence
+on:
+  push:
+    branches: [feature/line-color-catalog]
+    paths:
+      - 'scripts/*line_color*.py'
+      - 'tests/test_line_color*.py'
+      - 'data/vbz-batch-inputs.json'
+      - '.github/workflows/line-color-batch.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p 'test_line_color*.py' -v
+      - run: python -m scripts.run_line_color_batch
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vbz-batch-evidence
+          path: batch-output/
