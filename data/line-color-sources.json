@@ -2979,10 +2979,17 @@
       "operator and mode and line identity",
       "original artifact or reproducible extraction evidence",
       "color role and RGB",
-      "independent validation"
+      "documented publication or confirmation date, or individual verification if unknown",
+      "independent validation only as required by age and completeness"
     ],
     "legacy_statuses": "Do not interpret previous page-found or verified-page labels as validated color sources.",
-    "sbb_online": "mandatory fallback; interactive extraction still pending"
+    "sbb_online": "mandatory fallback; interactive extraction still pending",
+    "vbz_age_policy": {
+      "current_complete": "direct acceptance without sampling, <= one calendar year",
+      "stale_complete": "ceil(10%) per operator/mode/validity; escalate to ceil(30%) then full review",
+      "missing": "individual verification",
+      "unknown_date": "establish freshness or individually verify"
+    }
   },
   "coverage_reference": {
     "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
