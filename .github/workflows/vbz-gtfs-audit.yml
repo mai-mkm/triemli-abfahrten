@@ -1,0 +1,25 @@
+name: VBZ GTFS evidence audit
+on:
+  push:
+    branches: [feature/line-color-catalog]
+    paths:
+      - 'scripts/vbz-gtfs-audit.py'
+      - '.github/workflows/vbz-gtfs-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/vbz-gtfs-audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vbz-gtfs-evidence
+          path: vbz-gtfs-*.json
+          if-no-files-found: error

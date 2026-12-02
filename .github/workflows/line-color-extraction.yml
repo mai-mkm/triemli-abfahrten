@@ -1,0 +1,234 @@
+name: Line color extraction
+on:
+  push:
+    branches: [feature/line-color-catalog]
+    paths: ['.github/workflows/line-color-extraction.yml', 'scripts/**', 'data/line-color-sources.json']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '23 6 * * 1'
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      machine: ${{ steps.matrix.outputs.machine }}
+      timetable: ${{ steps.matrix.outputs.timetable }}
+      network: ${{ steps.matrix.outputs.network }}
+      website: ${{ steps.matrix.outputs.website }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: matrix
+        run: |
+          python - <<'PY'
+          import json, os
+          sources=json.load(open("data/line-color-sources.json"))["sources"]
+          legacy={"machine":["zvv","ch","geops-inventory","ch-current-permalink","ch-future-permalink","tpg-api-doc","sitg-tpg-tram","sitg-tpg-limited"],"timetable":["bernmobil-lines","tpl-lines","tpl-line8","vbsg-lines","zvb-lines"],"network":["bvb-night","tpg-map-2027","bvb-2026","blt-network","vbl-2026","postauto-network","transn-plans","transn-2026","vbsg-network","zvb-2026","zvb-2027"],"website":["basel-history","tl-historical"]}
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              for stage, ids in legacy.items():
+                  selected=sorted(set(ids)|{s["id"] for s in sources if s.get("stage")==stage})
+                  print(stage+"="+json.dumps(selected),file=f)
+          PY
+  parser-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s scripts -p 'test_machine_color_probes.py'
+      - run: python -m unittest discover -s scripts -p 'test_monochrome_review.py'
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build-line-inventory.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: national-inventory
+          path: extraction/
+  coverage:
+    needs: [inventory]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - run: python scripts/audit-line-coverage.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: national-coverage-audit
+          path: audit/
+  machine:
+    needs: [plan, inventory, parser-tests]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ${{ fromJSON(needs.plan.outputs.machine) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - run: pip install pymupdf pillow numpy scikit-image
+      - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.source }}
+          path: extraction/
+  timetable:
+    needs: [plan, inventory, machine]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ${{ fromJSON(needs.plan.outputs.timetable) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: prior-evidence
+      - run: pip install pymupdf pillow numpy scikit-image
+      - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.source }}
+          path: extraction/
+  sbb-browser:
+    needs: [timetable]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/probe-sbb-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sbb-browser-diagnostic
+          path: sbb-evidence/
+  network:
+    needs: [plan, inventory, timetable, sbb-browser]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ${{ fromJSON(needs.plan.outputs.network) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: prior-evidence
+      - run: pip install pymupdf pillow numpy scikit-image
+      - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.source }}
+          path: extraction/
+  website:
+    needs: [plan, inventory, network]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        source: ${{ fromJSON(needs.plan.outputs.website) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: national-inventory
+          path: inventory
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: prior-evidence
+      - run: pip install pymupdf pillow numpy scikit-image
+      - run: python -m unittest discover -s scripts -p 'test_color_validation.py'
+      - run: python scripts/probe-line-color-sources.py --source "$SOURCE"
+        env:
+          SOURCE: ${{ matrix.source }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidence-${{ matrix.source }}
+          path: extraction/
+  summarize:
+    needs: [inventory, machine, timetable, network, website]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: evidence-*
+          path: evidence
+      - run: |
+          python - <<'PY'
+          import json,pathlib
+          rows=[]
+          for p in sorted(pathlib.Path('evidence').rglob('*-report.json')):
+              rows.extend(json.loads(p.read_text()))
+          pathlib.Path('summary.json').write_text(json.dumps(rows,indent=2))
+          print(json.dumps(rows,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extraction-summary
+          path: summary.json

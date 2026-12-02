@@ -1,0 +1,3092 @@
+{
+  "sources": [
+    {
+      "id": "zvv",
+      "url": "https://data.stadt-zuerich.ch/dataset/vbz_fahrplandaten_gtfs",
+      "license": "CC0",
+      "status": "schema_verified",
+      "format": "GTFS",
+      "fields": [
+        "route_color",
+        "route_text_color"
+      ]
+    },
+    {
+      "id": "ch",
+      "url": "https://opentransportdata.swiss/de/cookbook/timetable-cookbook/gtfs/",
+      "status": "no_color_fields"
+    },
+    {
+      "id": "sitg-tpg-tram",
+      "url": "https://thematic.sitg.ge.ch/arcgis/rest/services/MOBILITE_GENERAL/FeatureServer/39",
+      "format": "ArcGIS renderer",
+      "status": "map_colors_verified",
+      "license": "reuse terms pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "bvb-night",
+      "url": "https://www.bvb.ch/wp-content/bvb/dokumente/liniennetzplan/2025/Nachtnetz%20BVB_ab_Dez_2024.pdf",
+      "status": "historical_map_exact_hex_pending"
+    },
+    {
+      "id": "tpg-map-2027",
+      "url": "https://www.tpg.ch/sites/default/files/2026-11/Geneve%20TPG%20Plan%20Schematique%2020261213.pdf",
+      "status": "map_exact_hex_pending"
+    },
+    {
+      "id": "sitg-tpg-limited",
+      "url": "https://thematic.sitg.ge.ch/arcgis/rest/services/MOBILITE_GENERAL/FeatureServer/42",
+      "status": "renderer_extraction_pending"
+    },
+    {
+      "id": "tpg-api-doc",
+      "url": "https://www.tpg.ch/sites/default/files/2019-11/Opendata_tpg_documentation_utilisateurs_v12.pdf",
+      "status": "documented_GetLinesColors_live_access_unverified",
+      "format": "JSON/XML",
+      "fields": [
+        "lineCode",
+        "hexa"
+      ],
+      "note": "Example values are not real verified colors."
+    },
+    {
+      "id": "geops-inventory",
+      "url": "https://gtfs.geops.ch/",
+      "status": "inventory_candidate",
+      "format": "GTFS"
+    },
+    {
+      "id": "ch-current-permalink",
+      "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2026-gtfs2020/permalink",
+      "status": "listed_download_not_tested"
+    },
+    {
+      "id": "ch-future-permalink",
+      "url": "https://data.opentransportdata.swiss/en/dataset/timetable-2027-gtfs2020/permalink",
+      "status": "listed_download_not_tested"
+    },
+    {
+      "id": "bvb-2026",
+      "url": "https://www.bvb.ch/wp-content/bvb/dokumente/liniennetzplan/2026/Liniennetzplan_2026.pdf",
+      "format": "official PDF",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "blt-network",
+      "url": "https://www.blt.ch/mobilitaet/reisen/liniennetz-basel",
+      "format": "official index",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "bernmobil-lines",
+      "url": "https://www.bernmobil.ch/de/fahrplan-netz/fahrplan-nach-linien",
+      "format": "official line index",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbl-2026",
+      "url": "https://www.vbl.ch/fileadmin/01_vblAG/01_Fahrplaene_Netz/Fahrplaene_2026/Zonen_Netzplaene/Agglo_Luzern_A3_quer_25_web.pdf",
+      "format": "official PDF",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "postauto-network",
+      "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz",
+      "format": "official regional PDF index",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "basel-history",
+      "url": "https://www.wp.tram-bus-basel.ch/2020/04/18/linienfuehrung-und-nummerierung/",
+      "format": "secondary descriptive colors",
+      "status": "found_exact_hex_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpl-lines",
+      "url": "https://www.tplsa.ch/3/0/newlinee-e-orari-cerca.html",
+      "format": "official line index",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpl-line8",
+      "url": "https://www.tplsa.ch/15/28/new2r-linee-orari-linea-8.html",
+      "format": "official individual line",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "transn-plans",
+      "url": "https://www.transn.ch/plans/",
+      "format": "official plan index",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "transn-2026",
+      "url": "https://www.transn.ch/fileadmin/transn/pdf/Plans/plan_reseau_2026_transN.pdf",
+      "format": "official PDF valid 2025-12-14 to 2026-12-12",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tl-historical",
+      "url": "https://www.t-l.ch/app/uploads/2024/12/N%C2%B05_En-ligne-directe-avec-les-communes_avril-2024.pdf",
+      "format": "historical PDF",
+      "status": "exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsg-network",
+      "url": "https://www.vbsg.ch/home/fahrplaene-netzplan/linien-und-zonenplan.html",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsg-lines",
+      "url": "https://www.vbsg.ch/home/fahrplaene-netzplan/fahrplan-nach-linien.html",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zvb-2026",
+      "url": "https://www.zvb.ch/fileadmin/Files/Fahrplan/ZVB/2026/Liniennetzplan.pdf",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zvb-2027",
+      "url": "https://www.zvb.ch/fileadmin/Files/ZVB/Bilder_nach_Seitenstruktur/Fahrplan_und_Tickets/ZVB_Liniennetzplan_2027.pdf",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zvb-lines",
+      "url": "https://www.zvb.ch/fahrplan/fahrplan-zvb-2026/",
+      "status": "official_source_exact_colors_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "zvv-lines",
+      "region": "ZVV",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/haltestellenfahrplan.html/lines.html",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "bvb-timetable",
+      "region": "TNW",
+      "url": "https://www.bvb.ch/de/fahrplan/haltestellen-fahrplan/",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "tnw-timetable",
+      "region": "TNW",
+      "url": "https://www.tnw.ch/fahrplan-liniennetz/haltestellenfahrplaene/abruf-von-fahrplaenen",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "ava-timetable",
+      "region": "A-Welle",
+      "url": "https://www.aargauverkehr.ch/reisen/fahrplaene/fahrplan",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "bls-timetable",
+      "region": "Libero",
+      "url": "https://www.bls.ch/de/fahren/fahrplan/bls-linien",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "bba-timetable",
+      "region": "A-Welle",
+      "url": "https://www.busaarau.ch/fahrplan-und-netz/fahrplaene",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "tpg-lines",
+      "region": "unireso",
+      "url": "https://www.tpg.ch/fr/lignes",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "postauto-timetable",
+      "region": "national",
+      "url": "https://www3.postauto.ch/de/fahrplan-und-netz/haltestellenfahrplan",
+      "stage": "timetable",
+      "status": "pictogram_extraction_pending",
+      "format": "official timetable index"
+    },
+    {
+      "id": "engadin-timetable",
+      "region": "Engadin mobil",
+      "stage": "timetable",
+      "url": "https://engadinbus.ch/online-fahrplan",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "engadin-plan",
+      "region": "Engadin mobil",
+      "stage": "network",
+      "url": "https://engadinbus.ch/linienplan",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "a-welle-network",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://www.a-welle.ch/linien-und-zonen/liniennetzplaene/seite",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "a-welle-night",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://www.a-welle.ch/linien-und-zonen/nachtnetzplaene",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ostwind-network",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.ostwind.ch/about/services/zonenplaene/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "fribourg-agglo",
+      "region": "Frimobil",
+      "stage": "timetable",
+      "url": "https://www.agglo-fr.ch/mobilite/bus-agglomeration-fribourgeoise",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-network",
+      "region": "Frimobil",
+      "stage": "network",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/plans-du-reseau/reseaux-tpf/gclid/eaiaiqobchmi8zs7meccgamvud4gab0chqvjeaayasabegjmsfd_bwe",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "sbb-network",
+      "region": "national",
+      "stage": "network",
+      "url": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/streckennetz-netzplaene.html",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-timetable",
+      "region": "FlexTax",
+      "stage": "timetable",
+      "url": "https://www.vbsh.ch/fahrplan/fahrplan-broschueren",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-stops",
+      "region": "FlexTax",
+      "stage": "timetable",
+      "url": "https://www.vbsh.ch/fahrplan/haltestellen-fahrplaene",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-network",
+      "region": "FlexTax",
+      "stage": "network",
+      "url": "https://www.vbsh.ch/downloads",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vbsh-line1-2026",
+      "region": "FlexTax",
+      "stage": "timetable",
+      "url": "https://api.vbsh.ch/fileadmin/data/assets/pdf/dateien-2026/taschenfahrplan-linie-1-2026.pdf",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "passepartout-night",
+      "region": "Passepartout",
+      "stage": "timetable",
+      "url": "https://passepartout.ch/nachtnetz/fahrplan/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "passepartout-network",
+      "region": "Passepartout",
+      "stage": "network",
+      "url": "https://passepartout.ch/liniennetz-tarifzonen/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "churbus-downloads",
+      "region": "TransReno",
+      "stage": "timetable",
+      "url": "https://churbus.ch/downloads",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "aags-timetable",
+      "region": "Schwyz",
+      "stage": "timetable",
+      "url": "https://www.aags.ch/fahrplan",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "aags-network",
+      "region": "Schwyz",
+      "stage": "network",
+      "url": "https://www.aags.ch/fahrplan-2",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "z-pass-zones",
+      "region": "Z-Pass",
+      "stage": "network",
+      "url": "https://www.zvv.ch/de/abos-und-tickets/weitere-angebote/tarifverbund-z-pass/zonen-und-zonenplaene.html",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "mobilis-plans",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://www.mobilis-vaud.ch/plan/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-2026",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.vmcv.ch/page/le-reseau/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-2027",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.vmcv.ch/page/horaire-2027/",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-agglo",
+      "region": "Frimobil",
+      "stage": "timetable",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/horaire-par-reseaux/fribourg-agglo",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-regional",
+      "region": "Frimobil",
+      "stage": "timetable",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/horaire-par-reseaux/bus-regionaux",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tpf-traffic",
+      "region": "Frimobil",
+      "stage": "website",
+      "url": "https://www.tpf.ch/fr/horaires-et-reseaux/perturbations-et-travaux/info-trafic",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-stop-clpor",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://qrcode.vmcv.ch/stops/CLPOR_1",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "vmcv-stop-mxpla",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://qrcode.vmcv.ch/stops/MXPLA_1",
+      "status": "official_page_content_found_color_validation_pending",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "cj-vagabond-2022",
+      "region": "Vagabond",
+      "stage": "network",
+      "url": "https://www.les-cj.ch/files/3/Reseau_CJ_A3_2022.pdf",
+      "status": "historical_color_legend_reference_only",
+      "valid_from": "2021-12-12"
+    },
+    {
+      "id": "tl-network-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://www.t-l.ch/app/uploads/2025/12/Lausanne-plan-Geographique-Jour-2025-10-01-1.pdf",
+      "status": "official_map_color_validation_pending"
+    },
+    {
+      "id": "nstcm-tpn-2026",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.nstcm.ch/2026",
+      "status": "line_images_color_validation_pending"
+    },
+    {
+      "id": "sbb-departure-posters",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.sbb.ch/it/informazioni-viaggio/traffico-ferroviario/affissi-partenze.html",
+      "status": "station_pdf_discovery_pending"
+    },
+    {
+      "id": "sbb-online-timetable",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.sbb.ch/de/planen/reise",
+      "status": "interactive_rendering_pending",
+      "scope": "missing line colors only",
+      "identity": "operator + mode + line + timetable year",
+      "color_policy": "SBB display color candidate only; reject generic category colors; never overwrite verified operator colors"
+    },
+    {
+      "id": "national-hrdf-linie",
+      "region": "national",
+      "stage": "machine",
+      "url": "https://opentransportdata.swiss/en/cookbook/timetable-cookbook/hafas-rohdaten-format-hrdf/",
+      "status": "documentation_verified_download_and_parse_pending",
+      "fields": [
+        "K",
+        "F",
+        "B"
+      ],
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "url": "https://opentransportdata.swiss/de/cookbook/timetable-cookbook/hafas-rohdaten-format-hrdf/",
+        "example": {
+          "line": "68",
+          "foreground": "#FFFFFF",
+          "background": "#EC619F"
+        },
+        "note": "Documentation example only, not current operator assignment or live dataset validation"
+      }
+    },
+    {
+      "id": "amsa-lines",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://www.amsa.ch/orari/",
+      "operator_code": "736",
+      "status": "page_found_color_pending",
+      "note": "Page states validity from 2024-12-15; verify current timetable year"
+    },
+    {
+      "id": "fart-line1",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://fartiamo.ch/linea-1/?lang=de",
+      "operator_code": "817",
+      "status": "page_found_color_pending"
+    },
+    {
+      "id": "lugano-bus-directory",
+      "region": "Arcobaleno",
+      "stage": "website",
+      "url": "https://www.lugano.ch/vivere-lugano/muoversi-lugano/trasporti-pubblici/bus.html",
+      "status": "municipal_line_identity_reference_color_pending"
+    },
+    {
+      "id": "postauto-it-network",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.postauto.ch/it/orario-e-rete",
+      "operator_code": "801",
+      "status": "page_found_color_pending"
+    },
+    {
+      "id": "sbb-abfahrtsplakate-de",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/abfahrtsplakate.html",
+      "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "sbb-abfahrtsplakate-api",
+      "region": "national",
+      "stage": "timetable",
+      "url": "https://sbb.opendatasoft.com/explore/dataset/abfahrtsplakate0/",
+      "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "flp-s60",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://flpsa.ch/index/orari-e-biglietti/",
+      "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "postauto-regional-maps-it",
+      "region": "national",
+      "stage": "network",
+      "url": "https://www.postauto.ch/it/orario-e-rete/rete-di-trasporto",
+      "status": "source_page_verified_color_extraction_pending"
+    },
+    {
+      "id": "sbb-official-fpl-icons",
+      "region": "national",
+      "stage": "website",
+      "url": "https://digital.sbb.ch/de/foundation/assets/fpl/",
+      "status": "official_icon_catalog_confirmed",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official timetable icons; downloadable assets; product-brand icons must not be recolored.",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-design-manual-2012",
+      "region": "ZVV",
+      "stage": "machine",
+      "url": "https://www.zvv.ch/content/dam/zvv/stako/haltestelle/ZVV%20Design%20Manual%20Info%202011.pdf",
+      "status": "official_numeric_specification_historical_conflicts_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "page": 12,
+        "edition": "2012-10-31",
+        "note": "RGB and HTML columns disagree in multiple rows; preserve separately, do not promote to current validated colors.",
+        "examples": [
+          {
+            "lines": [
+              "2",
+              "15",
+              "304",
+              "743"
+            ],
+            "rgb": [
+              226,
+              10,
+              22
+            ],
+            "html": "#E2001A",
+            "foreground": "white"
+          },
+          {
+            "lines": [
+              "3",
+              "11",
+              "302",
+              "760"
+            ],
+            "rgb": [
+              0,
+              137,
+              47
+            ],
+            "html": "#009932",
+            "foreground": "white"
+          },
+          {
+            "lines": [
+              "7"
+            ],
+            "rgb": [
+              0,
+              0,
+              0
+            ],
+            "html": "#000000",
+            "foreground": "white"
+          },
+          {
+            "lines": [
+              "8",
+              "301",
+              "752"
+            ],
+            "rgb": [
+              138,
+              181,
+              31
+            ],
+            "html": "#B1C800",
+            "foreground": "black"
+          },
+          {
+            "lines": [
+              "12"
+            ],
+            "rgb": [
+              94,
+              179,
+              219
+            ],
+            "html": "#5EB3DB",
+            "foreground": "black"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mbc-lines",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://m.mbc.ch/lines",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "18 published line identities, PDF network links",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mbc-live",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://www.mbc.ch/prochain-depart-temps-reel",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "real-time access documented, colors untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "cj-current-network",
+      "region": "Vagabond",
+      "stage": "network",
+      "url": "https://www.les-cj.ch/Voyager/Plan-et-reseau",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 timetable and network explicitly listed",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "lex-timetables",
+      "region": "Léman Pass",
+      "stage": "timetable",
+      "url": "https://www.lemanexpress.com/de/ich-reise/",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF timetables L1–L7 and network links",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "lex-network-2026",
+      "region": "Léman Pass",
+      "stage": "network",
+      "url": "https://www.lemanexpress.com/wp-content/uploads/2025/11/2025_plan_lex.pdf?x55191=",
+      "status": "content_confirmed_color_pending",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF validity from 2025-12-14; legend shared blue regional stroke, not individual badge colors",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "rbs-network",
+      "url": "https://www.rbs.ch/unterwegs/fahrplan-und-haltestellen/liniennetz",
+      "stage": "network",
+      "region": "Libero",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official listing of 4 rail, 18 bus and 3 night lines; downloadable network PDFs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "rbs-timetable",
+      "url": "https://www.rbs.ch/unterwegs/fahrplan-und-haltestellen/fahrplan",
+      "stage": "timetable",
+      "region": "Libero",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Interactive timetable form confirmed; rendered symbols not tested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bern-municipal-index",
+      "url": "https://www.bern.ch/themen/mobilitat-und-verkehr/bus-tram-bahn/oevfahrplan",
+      "stage": "website",
+      "region": "Libero",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Municipal index of operator network maps",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "vbg-regional-network",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.vbg.ch/liniennetz-und-haltestellen/liniennetz-fahrplaene-und-haltestellen/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Three regional PDF maps plus interchange maps",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "vbsg-stop-timetables",
+      "region": "Ostwind",
+      "stage": "timetable",
+      "url": "https://www.vbsg.ch/home/fahrplaene-netzplan/fahrplan-nach-haltestellen.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 stop timetables and timetable booklet",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "vzo-map-2026",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.vzo.ch/files/files/Liniennetz-VZO-als-PDF.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "arl-map",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://m3.ti.ch/DT/dstm/sm/temi/trasporti/doc_schemi/LUG.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Cantonal map lines 19 441 461 462, valid from 2024-12-15; current validity unresolved",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-bus-map",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.szu.ch/de/api/download-1591/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "PDF titled Liniennetz 2025; validity unresolved",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "tpc-timetable-2026",
+      "region": "Mobilis",
+      "stage": "timetable",
+      "url": "https://tpc.ch/horaires-et-plans-tpc-trains-bus-mobichablais/horaires-a-telecharger/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Rail and bus downloadable timetables valid through 2026-12-12",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "abl-faq",
+      "region": "Arcobaleno",
+      "stage": "website",
+      "url": "https://autolinee.ch/faq/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "candidate",
+        "evidence": "Operator explicitly recommends SBB and own live timetable; not itself a color source",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsu-libero-2026",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.mylibero.ch/sites/default/files/2025-12/Liniennetz-Solothurn-2026_0.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 map, legend uses line styles and colors for service semantics; badge colors separate",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsu-aremo-2026",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.aremo-mobil.ch/sites/default/files/2026/AREMO-Liniennetz-2026-Solothurn.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Colored number boxes visible in PDF description",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "aremo-network-index",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.aremo-mobil.ch/unterwegs/fahrplan-und-haltestellen/liniennetz",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2027 Solothurn and Grenchen maps; separate validity",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-501-2026",
+      "region": "A-Welle",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/438/20.0%20501_520OLHA1_1_Hin.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 501 stop timetable valid 2025-12-14; RGB not verified",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "travys-yverdon-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://admin-website-478fe4.travys.ch/app/uploads/2025/11/Travys-Plan-Geographique-Yverdon-2026.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Seven differentiated route strokes 601 602 603 604 605 611 613; exact RGB and badge role untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-line-reference",
+      "region": "ZVV",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/ueber-die-szu/sihltalbahn-und-uetlibergbahn",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official S4 S10 identities, no RGB evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "arl-lugano-reference",
+      "region": "Arcobaleno",
+      "stage": "website",
+      "url": "https://www.lugano.ch/la-mia-citta/identita-e-storia/quartieri/molino-nuovo/trasporti/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Municipal confirmation of 441 and 461; no RGB evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-502-2026",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/446/4.0%20502_520TRZE1_1_Hin.pdf",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 502, valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-505-2026",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/450/29.0%20505_520OLHA1_1_Hin.pdf",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 505, valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-505-2026-second-stop",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/44F/25.0%20505_520OLCH1_1_Hin.pdf",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line 505 second stop; same publisher, not independent evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-situations",
+      "stage": "network",
+      "url": "https://bogg.ch/fahrplaene-und-netz/situationsplaene/",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Operator announces line and timetable PDFs for timetable change, webpage states 2026-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-online",
+      "stage": "timetable",
+      "url": "https://bogg.ch/fahrplaene-und-netz/online-fahrplan/",
+      "region": "A-Welle",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Journey input form; rendered result not tested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "travys-regional-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://admin-website-478fe4.travys.ch/app/uploads/2025/11/Travys-regional-2026-schematique.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Colored badges 615 green, 611 pink, 613 cyan, 685 magenta, 686 orange, B11 brown; TRAVYS bus strokes grey; no exact RGB",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "travys-le-chenit-2026",
+      "region": "Mobilis",
+      "stage": "network",
+      "url": "https://www.communeduchenit.ch/wp-content/uploads/2026/09/2026_Seniors-en-mouvement_VDJ.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Municipal copy of Yverdon map valid 2025-12-14; not independent reproduction",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-legacy-lines",
+      "region": "A-Welle",
+      "stage": "timetable",
+      "url": "https://old.bogg.ch/fahrplaene/linien.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Legacy line list 15 main entries; sidebar differs; current validity unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-legacy-map",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://old.bogg.ch/plaene/netzplan.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Legacy map index; image and validity unverified",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "abl-public-transport",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://www.autolinee.ch/trasporto-pubblico/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "candidate",
+        "evidence": "Search index lists Quadri Orari Valle di Blenio and SBB; direct access HTTP 500",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-2027-changes",
+      "region": "ZVV",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/api/download-2153/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official 2026-11-23 notice new bus 120 effective 2026-12-13; identity only",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "sob-rgb-2026",
+      "region": "SOB",
+      "stage": "network",
+      "url": "https://www.sob.ch/fileadmin/images/pdf/dienstleistungen/infrastruktur/2026_Liniennetzplan_A-Format-quer-RGB_25642614__003__gross.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "13 line identities and colored badges; valid 2025-12-14; RGB edition preferred",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "sob-cmyk-2026",
+      "region": "SOB",
+      "stage": "network",
+      "url": "https://www.sob.ch/fileadmin/images/pdf/unterwegs/2026_Liniennetzplan_A-Format-hoch-CMYK_25642634.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Same network valid 2025-12-14; CMYK comparison not independent",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "sob-lines",
+      "region": "SOB",
+      "stage": "website",
+      "url": "https://www.sob.ch/unterwegs-mit-der-sob/strecken-und-liniennetz/unsere-linien",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official operator and PDF references",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-network",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.thurbo.ch/ueber-thurbo/streckennetz-ostschweiz/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Day and night network downloads",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-timetable",
+      "region": "Ostwind",
+      "stage": "timetable",
+      "url": "https://www.thurbo.ch/reisen/sbb-fahrplan/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "SBB timetable and station PDF tables",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-changes-2026",
+      "region": "Ostwind",
+      "stage": "website",
+      "url": "https://www.thurbo.ch/reisen/fahrplanwechsel/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "S3 replaces former S5 to Bregenz; identity only",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-map-2025",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.thurbo.ch/fileadmin/user_upload/PDF/Thurbo-Liniennetzplan-2025.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Historical only; changes in 2026",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "rhb-network",
+      "region": "Graubünden",
+      "stage": "network",
+      "url": "https://www.rhb.ch/de/streckennetz/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official full network PDF index; individual badges unverified",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-sbahn-vbz-2026",
+      "stage": "network",
+      "url": "https://www.stadt-zuerich.ch/content/dam/vbz/de/fahrplan/liniennetzplaene/liniennetzplaene-2026/Liniennetzplan_S-Bahn_Ganzer_Verbund.pdf",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official map valid 2025-12-14 with colored line numbers including S4 S10",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-selnau-timetable-2026",
+      "stage": "timetable",
+      "url": "https://online.fahrplaninfo.zvv.ch/frame_hst3.php?%24hstName=Z%EF%BF%BDrich%2C+Bahnhof+Selnau&hstNr=2551&lang=de",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "S4 S10 SN4 listed with validity 2025-12-14 to 2026-12-12; badge extraction untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-regional-22-2026",
+      "stage": "network",
+      "url": "https://www.zvv.ch/content/dam/zvv/publikationen/netzpl%C3%A4ne/regionalnetzplaene/22-regionalnetz.pdf",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official regional map with S4 and other lines, valid 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-s4-alternative",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/hb/fahrgaeste-s4/",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official alternative route information; graphic extraction untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "szu-s10-alternative",
+      "stage": "website",
+      "url": "https://www.szu.ch/de/hb/fahrgaeste-s10/",
+      "region": "ZVV",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official alternative route information; graphic extraction untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "abl-135-2026",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://m3.ti.ch/DT/dstm/sm/temi/trasporti/doc_nodi/135_A_CBLPA1.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "ABL 135 official stop timetable valid 2025-12-14; color unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-stop-search",
+      "region": "Arcobaleno",
+      "stage": "timetable",
+      "url": "https://m3.ti.ch/DT/dstm/sm/temi/trasporti/ricerca/default.php?sceltaFermata=1150",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official searchable operator and line index; ABL 135 verified",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-network-index",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www4.ti.ch/dt/dstm/sm/temi/trasporti-pubblici/per-saperne-di-piu/documenti/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Five regional schematic maps plus railway map; individual PDFs unverified",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "travys-changes-2026",
+      "region": "Mobilis",
+      "stage": "website",
+      "url": "https://admin-website-478fe4.travys.ch/app/uploads/2025/12/251124CP-Changement-dhoraire-2026.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "R11 suspended throughout 2026 replaced by B11; 691–693 changes; identity only",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "travys-r4-2026",
+      "region": "Mobilis",
+      "stage": "website",
+      "url": "https://admin-website-478fe4.travys.ch/app/uploads/2026/06/Communique-de-presse-TRAVYS-x-CFF-Remplacement-trains-par-bus-Le-Brassus%E2%80%93Le-Pont-et-Le-Day-cet-ete.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "R4 identity and temporary replacement; no color evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-ostschweiz-2025",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.thurbo.ch/fileadmin/user_upload/PDF/Thurbo-Liniennetzplan_Ostschweiz-2025.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Historical regional network; not valid evidence for 2026 without comparison",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-bus-geodata",
+      "region": "Arcobaleno",
+      "stage": "machine",
+      "url": "https://data.geo.ti.ch/?p=ti_012_1_v1_0",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "INTERLIS bus network ZIP dated 2026-11-24; identity candidate, schema and color fields untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-bav-concession",
+      "region": "Ostwind",
+      "stage": "website",
+      "url": "https://www.output.tu-verzeichnisse.bav.admin.ch/Pages/Licenses/About.aspx?LicenseId=3022",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Operator and route identity reference, no color evidence; page includes future change date 2026-12-13",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-BEL",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/BEL.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 4 pages; mixed 2025 and 2026 validity; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-LOC",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/LOC.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 8 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-LUG",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/LUG.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 9 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-MEN",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/MEN.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 2 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-RTV",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/RTV.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 5 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ticino-direct-FER",
+      "region": "Arcobaleno",
+      "stage": "network",
+      "url": "https://www3.ti.ch//DT/dstm/sm/temi/trasporti/doc_schemi/FER.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official linked PDF, 2 pages; page-specific validity pending; RGB not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "thurbo-current-linked-map",
+      "region": "Ostwind",
+      "stage": "network",
+      "url": "https://www.thurbo.ch/fileadmin/user_upload/1_Reisen/Reiseinfos/Thurbo-Liniennetzplan_Ostschweiz.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Direct PDF linked by current official timetable page; edition and RGB pending",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-509-2026",
+      "region": "A-Welle",
+      "stage": "timetable",
+      "url": "https://www.bogg.ch/cust/files/488/4.0%20509_520OLHR1_1_Hin.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "509 valid from 2025-12-14",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bogg-current-network-index",
+      "region": "A-Welle",
+      "stage": "network",
+      "url": "https://bogg.ch/fahrplaene-und-netz/zonen-und-netzplaene/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Current operator network index reachable",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "rhb-current-line-identity",
+      "region": "Graubünden",
+      "stage": "website",
+      "url": "https://www.rhb.ch/de/aktuelles/betriebslage/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "R1 Davos–Filisur confirmed; no color evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "ab-timetable-index",
+      "region": "Ostwind",
+      "stage": "timetable",
+      "url": "https://appenzellerbahnen.ch/de/reiseinformationen/fahrplan.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Six railway corridors with station departure tables valid 2025-12-14; two regional map downloads; RGB unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "gr-canton-network",
+      "region": "Graubünden",
+      "stage": "network",
+      "url": "https://www.gr.ch/DE/institutionen/verwaltung/diem/aev/oev/angebote/liniennetz/Seiten/liniennetz.aspx",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official canton refers to graubünden invia, historical network graphics 2023–2025 only",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-regional-index-all",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/zonen-zonenplaene/regionalnetz.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official regional PDF index indexed by stop; individual PDF validity pending",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zvv-network-index-all",
+      "region": "ZVV",
+      "stage": "network",
+      "url": "https://www.zvv.ch/de/fahrplan-und-informationen/zonen-zonenplaene.html",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Six day network downloads and three night network downloads; individual colors unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "asm-map-index",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.asmobil.ch/oeffentlicher-verkehr/fahrplan/liniennetz-und-zonenplaene/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Six downloadable network PDFs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "asm-map-2026",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.asmobil.ch/de/assets/uploads/files/oeffentlicher-verkehr/fahrplan/liniennetz-und-zonenplaene/251214-liniennetzasm2026-asmobil.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 network map text includes S37, 72–75; exact color role untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "asm-platform-index",
+      "region": "Libero",
+      "stage": "network",
+      "url": "https://www.asmobil.ch/de/oeffentlicher-verkehr/fahrplan/kantenplaene/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Ten platform PDFs, Langenthal 2026 and 2027 separated",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "asm-timetable",
+      "region": "Libero",
+      "stage": "timetable",
+      "url": "https://www.asmobil.ch/de/oeffentlicher-verkehr/fahrplan/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "SBB form and static/dynamic departure table references",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "transn-online",
+      "region": "Onde Verte",
+      "stage": "timetable",
+      "url": "https://www.transn.ch/voyageurs/voyager/horaires/calculateur-itineraire/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Journey form, rendered badges untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mob-timetable-2026",
+      "region": "Vaud",
+      "stage": "timetable",
+      "url": "https://support.mob.ch/hc/de-ch/articles/17789323039901-Was-sind-die-Zugfahrpl%C3%A4ne",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Download index valid 2025-12-14 through 2026-12-12",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mob-mvr-traffic",
+      "region": "Vaud",
+      "stage": "website",
+      "url": "https://trafic.mob.ch/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Operator separated filters, internal identifiers not passenger line numbers",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bls-ship-2026",
+      "region": "Bern",
+      "stage": "timetable",
+      "url": "https://www.bls-schiff.ch/sites/default/files/2025-12/fahrplan_bls_schifffahrt_2026.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Thun and Brienz seasonal timetables; course numbers not line IDs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "sgv-winter-2026",
+      "region": "Passepartout",
+      "stage": "timetable",
+      "url": "https://www.lakelucerne.ch/fileadmin/user_upload/PDF/Ihr_Schifffahrts-Erlebnis/Fahrplan_Preise/Fahrplan/Saisonaler_Fahrplan/Fahrplan_Winter_19.10-12.12.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Explicit line 3600 distinct from course numbers; valid 2026-10-19 through 2026-12-12",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zsg-traffic",
+      "region": "ZVV",
+      "stage": "timetable",
+      "url": "https://cdn.zsg.ch/de/verkehrslage/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Special timetable through 2026-12-31 and from 2027-01-01, colors unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "tmr-timetable-2026",
+      "region": "Wallis",
+      "stage": "timetable",
+      "url": "https://www.tmrsa.ch/horaires/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2025-12-14 to 2026-12-12; R85, 201,203,210,211,241–243,251–253,271–273, Verbier 1–7; individual colors unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "tmr-network",
+      "region": "Wallis",
+      "stage": "network",
+      "url": "https://www.tmrsa.ch/plan-du-reseau/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official schematic network map download; image not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "cgn-timetable",
+      "region": "Genfersee",
+      "stage": "timetable",
+      "url": "https://www.cgn.ch/de/horaires-billets",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "N1–N4 and general 2026 PDF link; RGB unknown",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsg-downloads",
+      "region": "Bern",
+      "stage": "network",
+      "url": "https://www.bielersee.ch/downloads",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Five maps and seasonal timetable downloads 2026/2027",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsg-summer-2026",
+      "region": "Bern",
+      "stage": "timetable",
+      "url": "https://www.bielersee.ch/fileadmin/bielersee/dokumente/Downloads/Fahrplan/2026_WEB_BSG_Fahrplan_Sommer_20250926.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026-05-02 to 2026-10-04; course numbers not verified line IDs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "vsu-2027",
+      "region": "Bodensee",
+      "stage": "timetable",
+      "url": "https://www.bodensee-schiffe.ch/wp-content/uploads/2026/11/VSU_Fahrplan-2027-Web.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Combined seasonal timetables; no verified badge colors",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bsb-downloads",
+      "region": "Bodensee",
+      "stage": "network",
+      "url": "https://www.bsb.de/de/info-service/downloads",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "2026 overview and ferry timetable, 2027 VSU timetable",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "mgb-bav-identity",
+      "region": "Wallis",
+      "stage": "website",
+      "url": "https://www.output.tu-verzeichnisse.bav.admin.ch/Pages/Licenses/About.aspx?LicenseId=116",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "R40 and R45 identities, valid through 2026-12-12; no color evidence",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "zb-downloads",
+      "region": "Zentralschweiz",
+      "stage": "timetable",
+      "url": "https://www.zentralbahn.ch/de/kennenlernen/downloadcenter",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Explicit referral to SBB for all station departure tables and maps",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-2026-national",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/de/dataset/timetablenetex_2026",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "National test dataset including ropeways; actual color fields not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-2027-national",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/de/dataset/timetablenetex_2027",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "National test dataset for 2027; actual color fields not inspected",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "national-stop-frequency",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/de/dataset/halte",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Line, mode and station frequency dataset calculated January 2026; useful for identity",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "national-mode-list",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/transport-modes/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official mode and submode definitions, public-use and validity fields",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "lnm-season-2026",
+      "region": "Neuchâtel",
+      "stage": "timetable",
+      "url": "https://www.lnm.ch/files/2/LNM_Affiche%20horaire%202026_WEB_FR-DE-FINAL_R.pdf",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official seasonal timetable and map; course numbers not verified line IDs",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "lnm-timetable-index",
+      "region": "Neuchâtel",
+      "stage": "timetable",
+      "url": "https://www.lnm.ch/?id=11&page=horaire",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Official seasonal 2026 timetable index",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-cableways-beta",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://data.opentransportdata.swiss/dataset/seilbahnen-netex",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Partial supplementary cableway and ski lift dataset; colors untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "netex-swiss-cookbook",
+      "region": "CH",
+      "stage": "machine",
+      "url": "https://opentransportdata.swiss/de/cookbook/timetable-cookbook/netex/",
+      "verification": {
+        "date": "2026-11-29",
+        "level": "documented_capability",
+        "evidence": "Swiss profile documentation, ServiceFrame and CommonFrame; actual colors untested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "hrdf-national-2026",
+      "stage": "machine",
+      "region": "CH",
+      "year": 2026,
+      "url": "https://data.opentransportdata.swiss/dataset/timetable-54-2026-hrdf/permalink",
+      "format": "HRDF",
+      "verification": {
+        "level": "candidate",
+        "evidence": "Official passenger dataset listed; permalink download and LINIE contents not yet tested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "hrdf-national-2027",
+      "stage": "machine",
+      "region": "CH",
+      "year": 2027,
+      "url": "https://data.opentransportdata.swiss/dataset/timetable-54-2027-hrdf/permalink",
+      "format": "HRDF",
+      "verification": {
+        "level": "candidate",
+        "evidence": "Official passenger dataset listed; permalink download and LINIE contents not yet tested",
+        "individual_line_rgb_verified": false
+      }
+    },
+    {
+      "id": "bernmobil-network-bern-2026",
+      "url": "https://www.bernmobil.ch/sites/default/files/2025-11/Libero%20Netzplan%20Bern%202026.pdf",
+      "stage": "network",
+      "format": "PDF",
+      "operator": "Bernmobil",
+      "year": 2026,
+      "valid_from": "2025-12-14",
+      "status": "candidate",
+      "checked": "2026-11-29",
+      "notes": "Shared Libero network: identify operator and color role independently; mandatory monochrome cross-check."
+    },
+    {
+      "id": "bernmobil-network-regional-2026",
+      "url": "https://www.bernmobil.ch/sites/default/files/2025-11/Libero%20Netzplan%20Belp-M%C3%BCnsingen-Konolfingen%202026.pdf",
+      "stage": "network",
+      "format": "PDF",
+      "operator": "Bernmobil",
+      "year": 2026,
+      "valid_from": "2025-12-14",
+      "status": "candidate",
+      "checked": "2026-11-29",
+      "notes": "Shared Libero network: identify operator and color role independently; mandatory monochrome cross-check."
+    },
+    {
+      "id": "existing-app-zvv-palette",
+      "url": "https://github.com/mai-mkm/triemli-abfahrten/blob/main/index.html",
+      "format": "JavaScript palette",
+      "status": "existing_application_historical_manual"
+    },
+    {
+      "id": "zvv-manual-2012-p12-13",
+      "url": "https://www.zvv.ch/content/dam/zvv/stako/haltestelle/ZVV%20Design%20Manual%20Info%202011.pdf#page=13",
+      "format": "PDF",
+      "status": "historical_official_numeric_definition",
+      "pages": [
+        12,
+        13
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "name": "ZVV",
+      "status": "schema_verified"
+    },
+    {
+      "name": "TNW",
+      "status": "historical_map_found"
+    },
+    {
+      "name": "Libero",
+      "status": "pending"
+    },
+    {
+      "name": "Passepartout",
+      "status": "pending"
+    },
+    {
+      "name": "Ostwind",
+      "status": "operator_sources_found"
+    },
+    {
+      "name": "A-Welle",
+      "status": "pending"
+    },
+    {
+      "name": "Z-Pass",
+      "status": "pending"
+    },
+    {
+      "name": "Mobilis",
+      "status": "operator_sources_found"
+    },
+    {
+      "name": "unireso",
+      "status": "partial_map_colors_verified"
+    },
+    {
+      "name": "Frimobil",
+      "status": "pending"
+    },
+    {
+      "name": "Onde Verte",
+      "status": "operator_sources_found"
+    },
+    {
+      "name": "Vagabond",
+      "status": "pending"
+    },
+    {
+      "name": "Arcobaleno",
+      "status": "operator_sources_found"
+    },
+    {
+      "name": "Engadin mobil",
+      "status": "pending"
+    },
+    {
+      "name": "TransReno",
+      "status": "pending"
+    },
+    {
+      "name": "FlexTax",
+      "status": "pending"
+    },
+    {
+      "name": "Schwyz",
+      "status": "pending"
+    },
+    {
+      "name": "Zug",
+      "status": "operator_sources_found"
+    },
+    {
+      "name": "Léman Pass",
+      "status": "pending"
+    }
+  ],
+  "records": [
+    {
+      "key": "sitg-tpg-tram:TPG:tram:12",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "12",
+      "background": "#F5A300",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:14",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "14",
+      "background": "#5A1E82",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:15",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "15",
+      "background": "#84471C",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:17",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "17",
+      "background": "#00ACE7",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "sitg-tpg-tram:TPG:tram:18",
+      "operator": "TPG",
+      "mode": "tram",
+      "line": "18",
+      "background": "#B82F89",
+      "foreground": null,
+      "source": "sitg-tpg-tram",
+      "status": "official_geodata_map_color_not_brand_verified"
+    },
+    {
+      "key": "existing-app-zvv-palette:2",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "2",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:15",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "15",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:304",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "304",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:743",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "743",
+      "background": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:3",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "3",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:11",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "11",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:302",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "302",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:760",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "760",
+      "background": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:4",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "4",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:9",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "9",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:303",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "303",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:751",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "751",
+      "background": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:5",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "5",
+      "background": "#955C23",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:305",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "305",
+      "background": "#955C23",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:6",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "6",
+      "background": "#DDA245",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:307",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "307",
+      "background": "#DDA245",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:7",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "7",
+      "background": "#000000",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:8",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "8",
+      "background": "#B1C800",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:301",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "301",
+      "background": "#B1C800",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:752",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "752",
+      "background": "#B1C800",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:10",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "10",
+      "background": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:308",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "308",
+      "background": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:748",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "748",
+      "background": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:12",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "12",
+      "background": "#5EB3DB",
+      "foreground": "#000000",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:13",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "13",
+      "background": "#FFD500",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:306",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "306",
+      "background": "#FFD500",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:14",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "14",
+      "background": "#008DC5",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:309",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "bus",
+      "line": "309",
+      "background": "#008DC5",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:16",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "16",
+      "background": "#103752",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "existing-app-zvv-palette:17",
+      "association": "ZVV",
+      "operator": null,
+      "mode": "tram",
+      "line": "17",
+      "background": "#8E224D",
+      "foreground": "#FFFFFF",
+      "source": "existing-app-zvv-palette",
+      "status": "existing_app_definition_current_identity_pending"
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:2",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "2",
+      "background": "#E2001A",
+      "printed_rgb": "#E20A16",
+      "printed_html": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:15",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "15",
+      "background": "#E2001A",
+      "printed_rgb": "#E20A16",
+      "printed_html": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:304",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "304",
+      "background": "#E2001A",
+      "printed_rgb": "#E20A16",
+      "printed_html": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:743",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "743",
+      "background": "#E2001A",
+      "printed_rgb": "#E20A16",
+      "printed_html": "#E2001A",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:3",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "3",
+      "background": "#009932",
+      "printed_rgb": "#00892F",
+      "printed_html": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:11",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "11",
+      "background": "#009932",
+      "printed_rgb": "#00892F",
+      "printed_html": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:302",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "302",
+      "background": "#009932",
+      "printed_rgb": "#00892F",
+      "printed_html": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:760",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "760",
+      "background": "#009932",
+      "printed_rgb": "#00892F",
+      "printed_html": "#009932",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:4",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "4",
+      "background": "#443F8F",
+      "printed_rgb": "#11296F",
+      "printed_html": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:9",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "9",
+      "background": "#443F8F",
+      "printed_rgb": "#11296F",
+      "printed_html": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:303",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "303",
+      "background": "#443F8F",
+      "printed_rgb": "#11296F",
+      "printed_html": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:751",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "751",
+      "background": "#443F8F",
+      "printed_rgb": "#11296F",
+      "printed_html": "#443F8F",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:5",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "5",
+      "background": "#955C23",
+      "printed_rgb": "#734522",
+      "printed_html": "#955C23",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:305",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "305",
+      "background": "#955C23",
+      "printed_rgb": "#734522",
+      "printed_html": "#955C23",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:6",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "6",
+      "background": "#DDA245",
+      "printed_rgb": "#CA7D3C",
+      "printed_html": "#DDA245",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:307",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "307",
+      "background": "#DDA245",
+      "printed_rgb": "#CA7D3C",
+      "printed_html": "#DDA245",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:7",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "7",
+      "background": "#000000",
+      "printed_rgb": "#000000",
+      "printed_html": "#000000",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:8",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "8",
+      "background": "#B1C800",
+      "printed_rgb": "#8AB51F",
+      "printed_html": "#B1C800",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:301",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "301",
+      "background": "#B1C800",
+      "printed_rgb": "#8AB51F",
+      "printed_html": "#B1C800",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:752",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "752",
+      "background": "#B1C800",
+      "printed_rgb": "#8AB51F",
+      "printed_html": "#B1C800",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:10",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "10",
+      "background": "#E52D87",
+      "printed_rgb": "#E12472",
+      "printed_html": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:308",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "308",
+      "background": "#E52D87",
+      "printed_rgb": "#E12472",
+      "printed_html": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:748",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "748",
+      "background": "#E52D87",
+      "printed_rgb": "#E12472",
+      "printed_html": "#E52D87",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:12",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "12",
+      "background": "#5EB3DB",
+      "printed_rgb": "#5EB3DB",
+      "printed_html": "#5EB3DB",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:13",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "13",
+      "background": "#FFD500",
+      "printed_rgb": "#FFC100",
+      "printed_html": "#FFD500",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:306",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "306",
+      "background": "#FFD500",
+      "printed_rgb": "#FFC100",
+      "printed_html": "#FFD500",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:14",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "14",
+      "background": "#008DC5",
+      "printed_rgb": "#008DC5",
+      "printed_html": null,
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:309",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "309",
+      "background": "#008DC5",
+      "printed_rgb": "#008DC5",
+      "printed_html": null,
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:16",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "16",
+      "background": "#103752",
+      "printed_rgb": "#103752",
+      "printed_html": "#103752",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:17",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "tram",
+      "line": "17",
+      "background": "#8E224D",
+      "printed_rgb": "#8E224D",
+      "printed_html": "#8E224D",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 12
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:31",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "31",
+      "background": "#A5A2C6",
+      "printed_rgb": "#A5A2C6",
+      "printed_html": "#A5A2C6",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:32",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "32",
+      "background": "#CCB2D1",
+      "printed_rgb": "#CCB2D1",
+      "printed_html": "#CCB2D1",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:33",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "33",
+      "background": "#DAD69C",
+      "printed_rgb": "#DAD69C",
+      "printed_html": "#DAD69C",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:46",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "46",
+      "background": "#C1D59F",
+      "printed_rgb": "#C1D59F",
+      "printed_html": "#C1D59F",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:62",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "62",
+      "background": "#CAC0B6",
+      "printed_rgb": "#CAC0B6",
+      "printed_html": "#CAC0B6",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:72",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "72",
+      "background": "#C6A693",
+      "printed_rgb": "#C6A693",
+      "printed_html": "#C6A693",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:80",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "80",
+      "background": "#CBCFB3",
+      "printed_rgb": "#CBCFB3",
+      "printed_html": "#CBCFB3",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:94",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "94",
+      "background": "#A9A39B",
+      "printed_rgb": "#A9A39B",
+      "printed_html": "#A9A39B",
+      "foreground": "#FFFFFF",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    },
+    {
+      "key": "zvv-manual-2012-p12-13:311",
+      "operator": null,
+      "association": "ZVV",
+      "mode": "bus",
+      "line": "311",
+      "background": "#FF5D55",
+      "printed_rgb": "#FF5D55",
+      "printed_html": "#FF5D55",
+      "foreground": "#000000",
+      "source": "zvv-manual-2012-p12-13",
+      "status": "historical_official_definition_current_identity_pending",
+      "source_date": "2012-10-31",
+      "page": 13
+    }
+  ],
+  "agency_ids": {
+    "SBB": "11",
+    "Thurbo": "65",
+    "BVB": "823",
+    "BLT": "37",
+    "Bernmobil": "827"
+  },
+  "operator_discovery_sources": [
+    "https://www.vd.ch/mobilite/loffre-de-mobilite-a-votre-disposition/voies-ferrees",
+    "https://www.vd.ch/mobilite/loffre-de-mobilite-a-votre-disposition/bus",
+    "https://www.ticino.ch/it/ticket/partner/public-transport.html"
+  ],
+  "sbb_timetable_discovery": {
+    "deep_link_documentation": "https://company.sbb.ch/content/dam/internet/corporate/downloads/de/sbb-als-geschaeftspartner/dienstleistungen/fahrplanintegration/Deep_Linking_SBB_Fahrplan.pdf.sbbdownload.pdf",
+    "identity_reference": "https://opentransportdata.swiss/de/cookbook/open-journey-planner-ojp-landing-page/ojpstopeventrequest/",
+    "strategy": "Select representative adjacent stops per missing inventory line; query operating day; verify operator, mode, line and direction; inspect computed CSS and SVG; compare generic category styling and independent operator evidence; respect rate limits and access terms.",
+    "priority": "mandatory fallback for unresolved lines after operator timetable lookup",
+    "poster_dataset": "abfahrtsplakate0",
+    "poster_scope": "SBB-operated stations only; other operators require separate sources",
+    "documentation": "https://www.sbb.ch/de/hilfe-und-kontakt/produkte-services/fahrplan.html",
+    "inclusive_reference": "https://www.sbb.ch/de/reiseinformationen/apps/sbb-inclusive.html",
+    "search_status": "interactive journey search not yet executed"
+  },
+  "arcobaleno_operator_reference": {
+    "url": "https://www.ticino.ch/dam/jcr%3Ac7506763-6e01-4a7f-8b43-042a79ccbdbb/Condizioni%20utilizzo%20TiTi_2026-IT%20.pdf",
+    "scope": "Ticino Ticket participants, not necessarily exhaustive Arcobaleno operators",
+    "codes": {
+      "ABL": "862",
+      "AMSA": "736",
+      "ARL": "858",
+      "BPB": "609",
+      "PAG": "801",
+      "FART": "049",
+      "FART_BUS": "817",
+      "SBB_TILO": "011",
+      "FLP": "047",
+      "SNL_BUS": "737",
+      "SNL_SHIP": "190",
+      "SOB": "082",
+      "TPL": "955"
+    },
+    "note": "Business codes require crosswalk to GTFS agency IDs; not assumed identical."
+  },
+  "source_verification_policy": {
+    "levels": [
+      "candidate",
+      "documented_capability",
+      "sample_extracted",
+      "line_identity_verified",
+      "validated"
+    ],
+    "required_for_validated": [
+      "source URL",
+      "retrieval date",
+      "timetable validity",
+      "operator and mode and line identity",
+      "original artifact or reproducible extraction evidence",
+      "color role and RGB",
+      "documented publication or confirmation date, or individual verification if unknown",
+      "independent validation only as required by age and completeness"
+    ],
+    "legacy_statuses": "Do not interpret previous page-found or verified-page labels as validated color sources.",
+    "sbb_online": "mandatory fallback; interactive extraction still pending",
+    "vbz_age_policy": {
+      "current_complete": "direct acceptance without sampling, <= one calendar year",
+      "stale_complete": "ceil(10%) per operator/mode/validity; escalate to ceil(30%) then full review",
+      "missing": "individual verification",
+      "unknown_date": "establish freshness or individually verify"
+    }
+  },
+  "coverage_reference": {
+    "url": "https://opentransportdata.swiss/de/cookbook/masterdata-cookbook/swiss-line-directory/",
+    "note": "SLNID inventory; new model planned spring 2027; legacy data transition until approximately mid-2027"
+  },
+  "source_discovery_notes": {
+    "postauto": {
+      "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz",
+      "verified": "2026-11-29",
+      "regions": [
+        "Bern",
+        "Berner Oberland",
+        "Neuenburg",
+        "Jura",
+        "Nordschweiz",
+        "Ostschweiz",
+        "Wallis",
+        "Zentralschweiz",
+        "Zürich"
+      ],
+      "note": "Regional PDF listings verified; individual downloads and colors pending"
+    },
+    "sbb": {
+      "url": "https://www.sbb.ch/de/reiseinformationen/bahnverkehrsinfo/streckennetz-netzplaene.html",
+      "verified": "2026-11-29",
+      "note": "National network and long-distance line map PDFs confirmed; interactive journey symbols remain untested"
+    },
+    "abl": {
+      "live_candidate": "https://abl-bs.teqmonitoring.com/",
+      "sbb": "https://www.sbb.ch/it",
+      "evidence": "https://autolinee.ch/faq/"
+    },
+    "remaining_operator_gaps": [
+      "BSU/AREMO exact badge RGB",
+      "BOGG complete inventory and badge colors",
+      "TRAVYS regional and rail coverage",
+      "ABL direct color source",
+      "SZU current railway symbols",
+      "ARL current validity and colors",
+      "SBB interactive extraction"
+    ],
+    "rhb_annual_report": {
+      "url": "https://assets.eu.ctfassets.net/h76myjvzsgnd/35puE2e8fZLqqpXIHbp7Hm/0a8db8e80651b2fc0e505830b91765be/Gesch%C3%83_ftsbericht_und_Nachhaltigkeitsbericht_RhB_2025.pdf",
+      "note": "Network map uniform red strokes; not suitable as individual line color evidence"
+    },
+    "graubuenden_postauto": {
+      "url": "https://www.postauto.ch/de/fahrplan-und-netz/liniennetz?shortcut=pa-de-liniennetze",
+      "regions": [
+        "Landquart/Chur",
+        "Bündner Herrschaft",
+        "Chur/Flims/Laax/Ilanz",
+        "Prättigau",
+        "Klosters",
+        "Flüela",
+        "Davos",
+        "Surselva",
+        "Chur/Mittelbünden",
+        "Thusis",
+        "Mesolcina/Val Calanca",
+        "Oberengadin/Bergell",
+        "Scuol/Samnaun",
+        "Val Müstair/Zernez",
+        "Valposchiavo"
+      ],
+      "status": "Official index inspected; individual maps and RGB unverified"
+    },
+    "regionalps_rejected": {
+      "url": "https://www.regionalps.ch/data/documents/Travaux/regionalps_brochuretravaux_online.pdf",
+      "note": "Historical works brochure, uniform blue network, not current individual color evidence"
+    },
+    "final_review_2026_11_29": {
+      "status": "incomplete",
+      "remaining": [
+        "MGB individual badge colors",
+        "Zentralbahn individual badge colors",
+        "RegionAlps current map",
+        "RhB individual badge colors",
+        "NeTEx actual color field inspection",
+        "SBB online rendered badge extraction",
+        "national line coverage measurement"
+      ],
+      "sbb_posters_scope": "Official SBB poster page explicitly excludes stations operated by other rail companies; online journey fallback remains mandatory"
+    }
+  },
+  "monochrome_review_policy": {
+    "scope": "all_operators",
+    "mandatory_network_crosscheck": [
+      "Bernmobil"
+    ],
+    "trigger": "achromatic timetable badge, including black, white and grey",
+    "retain_original_badge": true,
+    "network_badge_role": "badge_background",
+    "network_stroke_role": "network_line_stroke",
+    "require_same_operator_mode_line_year": true,
+    "automatic_promotion": false,
+    "allow_confirmed_black": true,
+    "unresolved_status": "monochrome_crosscheck_pending",
+    "preserve_validated_records": true
+  }
+}
